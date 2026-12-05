@@ -1,0 +1,2685 @@
+{
+  "type": "unidraw",
+  "version": 1,
+  "source": "https://unidraw.io",
+  "elements": [
+    {
+      "id": "EtJgwIPs8ciITloh9JO1n",
+      "type": "sticker",
+      "schema": 2,
+      "position": {
+        "x": 335.6000061035156,
+        "y": -363.3999938964844
+      },
+      "size": {
+        "width": 104,
+        "height": 104
+      },
+      "version": 91,
+      "versionNonce": 896385956,
+      "createdAt": 1796464410571,
+      "updatedAt": 1796481714266,
+      "createdBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "updatedBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "alpha": 100,
+      "zIndex": 1,
+      "rotation": 0,
+      "groupIds": [],
+      "isLocked": false,
+      "isDeleted": false,
+      "isDTO": true,
+      "text": "<p>Blinky</p><p>(лидер)</p>",
+      "style": {
+        "tc": "#3A3A3A",
+        "tff": "EB Garamond, Segoe UI Emoji",
+        "tfs": 31,
+        "tfsa": true,
+        "ta": "m",
+        "tva": "m",
+        "fc": "#FFA191",
+        "fs": "s"
+      },
+      "isAuthorVisible": false
+    },
+    {
+      "id": "fQlHynMkGj21IXlgbPyPd",
+      "type": "text",
+      "schema": 2,
+      "position": {
+        "x": 305.54703142002273,
+        "y": -442.683593333596
+      },
+      "size": {
+        "width": 213.8000183105469,
+        "height": 39.6
+      },
+      "version": 273,
+      "versionNonce": 1766323612,
+      "createdAt": 1796465404616,
+      "updatedAt": 1796483238869,
+      "createdBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "updatedBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "alpha": 100,
+      "zIndex": 2,
+      "rotation": 0,
+      "groupIds": [],
+      "isLocked": false,
+      "isDeleted": false,
+      "isDTO": true,
+      "text": "<p>Types ghost</p>",
+      "style": {
+        "tc": "#272727",
+        "tff": "EB Garamond, Segoe UI Emoji",
+        "tfs": 36,
+        "ta": "s",
+        "tw": true
+      }
+    },
+    {
+      "id": "MAJlURh0-ZN4xkKtMYKS1",
+      "type": "sticker",
+      "schema": 2,
+      "position": {
+        "x": 336.00000031054685,
+        "y": -183.7999882644844
+      },
+      "size": {
+        "width": 103.99999979296877,
+        "height": 103.99999979296877
+      },
+      "version": 174,
+      "versionNonce": 553104804,
+      "createdAt": 1796465536274,
+      "updatedAt": 1796481707210,
+      "createdBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "updatedBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "alpha": 100,
+      "zIndex": 3,
+      "rotation": 0,
+      "groupIds": [],
+      "isLocked": false,
+      "isDeleted": false,
+      "isDTO": true,
+      "text": "<p>Pinky</p><p>(засада)</p>",
+      "style": {
+        "tc": "#3A3A3A",
+        "tff": "EB Garamond, Segoe UI Emoji",
+        "tfs": 30,
+        "tfsa": true,
+        "ta": "m",
+        "tva": "m",
+        "fc": "#FFBAC6",
+        "fs": "s"
+      },
+      "isAuthorVisible": false
+    },
+    {
+      "id": "sH8CIEGE2LPpH-_0xCvv5",
+      "type": "sticker",
+      "schema": 2,
+      "position": {
+        "x": 336.3999942070312,
+        "y": -4.199982647806699
+      },
+      "size": {
+        "width": 103.99999979296877,
+        "height": 103.99999979296877
+      },
+      "version": 141,
+      "versionNonce": 1938119836,
+      "createdAt": 1796465560836,
+      "updatedAt": 1796481732009,
+      "createdBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "updatedBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "alpha": 100,
+      "zIndex": 4,
+      "rotation": 0,
+      "groupIds": [],
+      "isLocked": false,
+      "isDeleted": false,
+      "isDTO": true,
+      "text": "<p>Inky</p><p>(избегание)</p>",
+      "style": {
+        "tc": "#3A3A3A",
+        "tff": "EB Garamond, Segoe UI Emoji",
+        "tfs": 20,
+        "tfsa": true,
+        "ta": "m",
+        "tva": "m",
+        "fc": "#90DCF9",
+        "fs": "s"
+      },
+      "isAuthorVisible": false
+    },
+    {
+      "id": "8syioCOn3UfKe2eEPTCFs",
+      "type": "sticker",
+      "schema": 2,
+      "position": {
+        "x": 335.6000057008787,
+        "y": 175.4000228959999
+      },
+      "size": {
+        "width": 103.99999979296877,
+        "height": 103.99999979296877
+      },
+      "version": 148,
+      "versionNonce": 1124623012,
+      "createdAt": 1796465587450,
+      "updatedAt": 1796481868861,
+      "createdBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "updatedBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "alpha": 100,
+      "zIndex": 5,
+      "rotation": 0,
+      "groupIds": [],
+      "isLocked": false,
+      "isDeleted": false,
+      "isDTO": true,
+      "text": "<p>Clyde</p><p>(скрытный)</p>",
+      "style": {
+        "tc": "#3A3A3A",
+        "tff": "EB Garamond, Segoe UI Emoji",
+        "tfs": 19,
+        "tfsa": true,
+        "ta": "m",
+        "tva": "m",
+        "fc": "#FFD08B",
+        "fs": "s"
+      },
+      "isAuthorVisible": false
+    },
+    {
+      "id": "qRSZUcRDBfs0zBqLgBoJ-",
+      "type": "sticker",
+      "schema": 2,
+      "position": {
+        "x": -188.51660726663437,
+        "y": -363.09526775512643
+      },
+      "size": {
+        "width": 103.9391832893408,
+        "height": 103.9391832893408
+      },
+      "version": 482,
+      "versionNonce": 1884735004,
+      "createdAt": 1796466998024,
+      "updatedAt": 1796478145583,
+      "createdBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "updatedBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "alpha": 100,
+      "zIndex": 6,
+      "rotation": 0,
+      "groupIds": [],
+      "isLocked": false,
+      "isDeleted": false,
+      "isDTO": true,
+      "text": "<p>&quot;Круиз Элрой&quot;</p>",
+      "style": {
+        "tc": "#3A3A3A",
+        "tff": "EB Garamond, Segoe UI Emoji",
+        "tfs": 31,
+        "tfsa": true,
+        "ta": "m",
+        "tva": "m",
+        "fc": "#FFA191",
+        "fs": "s"
+      },
+      "isAuthorVisible": false
+    },
+    {
+      "id": "xWy8o6bWLwd9Abv7KL8_e",
+      "type": "line",
+      "schema": 2,
+      "position": {
+        "x": 387.6000061035156,
+        "y": -259.3999938964844
+      },
+      "size": {
+        "width": 0.3999941035156098,
+        "height": 75.60000563199998
+      },
+      "version": 26,
+      "versionNonce": 1224567229,
+      "createdAt": 1796467203647,
+      "updatedAt": 1796477995759,
+      "createdBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "updatedBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "alpha": 100,
+      "zIndex": 7,
+      "rotation": 0,
+      "groupIds": [],
+      "isLocked": false,
+      "isDeleted": false,
+      "isDTO": true,
+      "points": [],
+      "style": {
+        "ss": "s",
+        "sc": "#3A3A3A",
+        "sw": 2,
+        "fc": "transparent",
+        "fs": "s",
+        "lst": 0,
+        "let": 2,
+        "lt": "c",
+        "lsc": 1
+      },
+      "tipPoints": {
+        "start": {
+          "boundToId": "EtJgwIPs8ciITloh9JO1n",
+          "snappedToEdge": true,
+          "position": {
+            "x": 0.5,
+            "y": 1
+          },
+          "absolutePosition": {
+            "x": 387.6000061035156,
+            "y": -259.3999938964844
+          }
+        },
+        "end": {
+          "boundToId": "MAJlURh0-ZN4xkKtMYKS1",
+          "snappedToEdge": true,
+          "position": {
+            "x": 0.5,
+            "y": 0
+          },
+          "absolutePosition": {
+            "x": 388.00000020703123,
+            "y": -183.7999882644844
+          }
+        }
+      }
+    },
+    {
+      "id": "30X0wIFuR8hbJnM80lbzm",
+      "type": "line",
+      "schema": 2,
+      "position": {
+        "x": 388.00000020703123,
+        "y": -79.79998847151563
+      },
+      "size": {
+        "width": 0.399993896484375,
+        "height": 75.60000582370893
+      },
+      "version": 21,
+      "versionNonce": 1272959187,
+      "createdAt": 1796467210931,
+      "updatedAt": 1796477998758,
+      "createdBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "updatedBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "alpha": 100,
+      "zIndex": 8,
+      "rotation": 0,
+      "groupIds": [],
+      "isLocked": false,
+      "isDeleted": false,
+      "isDTO": true,
+      "points": [],
+      "style": {
+        "ss": "s",
+        "sc": "#3A3A3A",
+        "sw": 2,
+        "fc": "transparent",
+        "fs": "s",
+        "lst": 0,
+        "let": 2,
+        "lt": "c",
+        "lsc": 1
+      },
+      "tipPoints": {
+        "start": {
+          "boundToId": "MAJlURh0-ZN4xkKtMYKS1",
+          "snappedToEdge": true,
+          "position": {
+            "x": 0.5,
+            "y": 1
+          },
+          "absolutePosition": {
+            "x": 388.00000020703123,
+            "y": -79.79998847151563
+          }
+        },
+        "end": {
+          "boundToId": "sH8CIEGE2LPpH-_0xCvv5",
+          "snappedToEdge": true,
+          "position": {
+            "x": 0.5,
+            "y": 0
+          },
+          "absolutePosition": {
+            "x": 388.3999941035156,
+            "y": -4.199982647806699
+          }
+        }
+      }
+    },
+    {
+      "id": "VH8vE6pqfzh8fqsgvXvuU",
+      "type": "line",
+      "schema": 2,
+      "position": {
+        "x": 387.60000559736307,
+        "y": 99.80001714516206
+      },
+      "size": {
+        "width": 0.7999885061525447,
+        "height": 75.60000575083785
+      },
+      "version": 21,
+      "versionNonce": 1823634707,
+      "createdAt": 1796467215379,
+      "updatedAt": 1796478001544,
+      "createdBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "updatedBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "alpha": 100,
+      "zIndex": 9,
+      "rotation": 0,
+      "groupIds": [],
+      "isLocked": false,
+      "isDeleted": false,
+      "isDTO": true,
+      "points": [],
+      "style": {
+        "ss": "s",
+        "sc": "#3A3A3A",
+        "sw": 2,
+        "fc": "transparent",
+        "fs": "s",
+        "lst": 0,
+        "let": 2,
+        "lt": "c",
+        "lsc": 1
+      },
+      "tipPoints": {
+        "start": {
+          "boundToId": "sH8CIEGE2LPpH-_0xCvv5",
+          "snappedToEdge": true,
+          "position": {
+            "x": 0.5,
+            "y": 1
+          },
+          "absolutePosition": {
+            "x": 388.3999941035156,
+            "y": 99.80001714516206
+          }
+        },
+        "end": {
+          "boundToId": "8syioCOn3UfKe2eEPTCFs",
+          "snappedToEdge": true,
+          "position": {
+            "x": 0.5,
+            "y": 0
+          },
+          "absolutePosition": {
+            "x": 387.60000559736307,
+            "y": 175.4000228959999
+          }
+        }
+      }
+    },
+    {
+      "id": "8lGbv_LC0bgi3nVwN6RRQ",
+      "type": "sticker",
+      "schema": 2,
+      "position": {
+        "x": 525.9036668470915,
+        "y": -986.8398837003937
+      },
+      "size": {
+        "width": 94.4000244140625,
+        "height": 94.4000244140625
+      },
+      "version": 216,
+      "versionNonce": 773313436,
+      "createdAt": 1796470428738,
+      "updatedAt": 1796479600859,
+      "createdBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "updatedBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "alpha": 100,
+      "zIndex": 10,
+      "rotation": 0,
+      "groupIds": [],
+      "isLocked": false,
+      "isDeleted": false,
+      "isDTO": true,
+      "text": "<p>Сетка</p><p>28x36 тайлов (каждый 8х8)</p>",
+      "style": {
+        "tc": "#3A3A3A",
+        "tff": "EB Garamond, Segoe UI Emoji",
+        "tfs": 16,
+        "tfsa": true,
+        "ta": "m",
+        "tva": "m",
+        "fc": "#F5F5F5",
+        "fs": "s"
+      },
+      "isAuthorVisible": false
+    },
+    {
+      "id": "mSsGDOXJGbecPn6R5wgj-",
+      "type": "sticker",
+      "schema": 2,
+      "position": {
+        "x": 753.7566397392014,
+        "y": -952.2296818127769
+      },
+      "size": {
+        "width": 124.80000305175788,
+        "height": 124.80000305175788
+      },
+      "version": 390,
+      "versionNonce": 280328732,
+      "createdAt": 1796472087591,
+      "updatedAt": 1796476804948,
+      "createdBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "updatedBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "alpha": 100,
+      "zIndex": 11,
+      "rotation": 0,
+      "groupIds": [],
+      "isLocked": false,
+      "isDeleted": false,
+      "isDTO": true,
+      "text": "<p>Fruits</p><p>(необяз)</p><p>1st - 70 dt</p><p>2nd - 170 dt</p>",
+      "style": {
+        "tc": "#3A3A3A",
+        "tff": "EB Garamond, Segoe UI Emoji",
+        "tfs": 24,
+        "tfsa": true,
+        "ta": "m",
+        "tva": "m",
+        "fc": "#F5F5F5",
+        "fs": "s"
+      },
+      "isAuthorVisible": false
+    },
+    {
+      "id": "aj0tePQDIzcQasPwB90w7",
+      "type": "sticker",
+      "schema": 2,
+      "position": {
+        "x": 641.8633208870042,
+        "y": -984.3631622598205
+      },
+      "size": {
+        "width": 99.2000274658204,
+        "height": 99.2000274658204
+      },
+      "version": 257,
+      "versionNonce": 1295721252,
+      "createdAt": 1796476757136,
+      "updatedAt": 1796482266849,
+      "createdBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "updatedBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "alpha": 100,
+      "zIndex": 13,
+      "rotation": 0,
+      "groupIds": [],
+      "isLocked": false,
+      "isDeleted": false,
+      "isDTO": true,
+      "text": "<p>Dots</p><p>240</p><p>10 point</p>",
+      "style": {
+        "tc": "#3A3A3A",
+        "tff": "EB Garamond, Segoe UI Emoji",
+        "tfs": 27,
+        "tfsa": true,
+        "ta": "m",
+        "tva": "m",
+        "fc": "#F5F5F5",
+        "fs": "s"
+      },
+      "isAuthorVisible": false
+    },
+    {
+      "id": "pRTeAjdGXFDfxQYGmKCho",
+      "type": "sticker",
+      "schema": 2,
+      "position": {
+        "x": 642.0000832513086,
+        "y": -871.5463781225307
+      },
+      "size": {
+        "width": 98.99991649072264,
+        "height": 98.99991649072264
+      },
+      "version": 348,
+      "versionNonce": 1130865436,
+      "createdAt": 1796476846477,
+      "updatedAt": 1796476886196,
+      "createdBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "updatedBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "alpha": 100,
+      "zIndex": 14,
+      "rotation": 0,
+      "groupIds": [],
+      "isLocked": false,
+      "isDeleted": false,
+      "isDTO": true,
+      "text": "<p>Energydots</p><p>4</p><p>50 point</p>",
+      "style": {
+        "tc": "#3A3A3A",
+        "tff": "EB Garamond, Segoe UI Emoji",
+        "tfs": 20,
+        "tfsa": true,
+        "ta": "m",
+        "tva": "m",
+        "fc": "#F5F5F5",
+        "fs": "s"
+      },
+      "isAuthorVisible": false
+    },
+    {
+      "id": "Cei4sNDFtahYgGLaRX5R-",
+      "type": "image",
+      "schema": 2,
+      "position": {
+        "x": 169.64903972208822,
+        "y": -1007.5409356997376
+      },
+      "size": {
+        "width": 341.5795792335552,
+        "height": 439.1737447288566
+      },
+      "version": 304,
+      "versionNonce": 813873180,
+      "createdAt": 1796477186122,
+      "updatedAt": 1796477208618,
+      "createdBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "updatedBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "alpha": 100,
+      "zIndex": 16,
+      "rotation": 0,
+      "groupIds": [],
+      "isLocked": false,
+      "isDeleted": false,
+      "isDTO": true,
+      "fileId": "n1tsX2LtRWUkUwCHgopYmYsv_gGflBdmawhziaOK",
+      "src": "https://unidraw-prod-public.t-static.ru/images/n1tsX2LtRWUkUwCHgopYmYsv_gGflBdmawhziaOK.png",
+      "scale": [
+        1,
+        1
+      ],
+      "style": {
+        "tc": "#3A3A3A",
+        "tff": "Neue Haas Unica, Segoe UI Emoji",
+        "tfs": 20,
+        "ta": "m",
+        "tva": "m",
+        "sc": "transparent",
+        "sw": 2,
+        "ss": "s"
+      },
+      "text": "<p></p>",
+      "status": "saved",
+      "crop": {
+        "rotation": 0,
+        "x": 0,
+        "y": 0,
+        "height": 1,
+        "width": 1,
+        "shape": "custom"
+      }
+    },
+    {
+      "id": "hdzogOQtQqgxUHa4eCaZh",
+      "type": "sticker",
+      "schema": 2,
+      "position": {
+        "x": 486.94333381971495,
+        "y": -363.38196100539216
+      },
+      "size": {
+        "width": 104,
+        "height": 104
+      },
+      "version": 120,
+      "versionNonce": 1435482788,
+      "createdAt": 1796477954246,
+      "updatedAt": 1796477966227,
+      "createdBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "updatedBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "alpha": 100,
+      "zIndex": 17,
+      "rotation": 0,
+      "groupIds": [],
+      "isLocked": false,
+      "isDeleted": false,
+      "isDTO": true,
+      "text": "<p>Всё время преследует пакмана</p>",
+      "style": {
+        "tc": "#3A3A3A",
+        "tff": "EB Garamond, Segoe UI Emoji",
+        "tfs": 21,
+        "tfsa": true,
+        "ta": "m",
+        "tva": "m",
+        "fc": "#FFA191",
+        "fs": "s"
+      },
+      "isAuthorVisible": false
+    },
+    {
+      "id": "Us8R1lLMYBJzKha-IrZc0",
+      "type": "line",
+      "schema": 2,
+      "position": {
+        "x": 281.58832979776923,
+        "y": -363.65055259043163
+      },
+      "size": {
+        "width": 2.255318241087366,
+        "height": 645.0062625325761
+      },
+      "version": 105,
+      "versionNonce": 442344996,
+      "createdAt": 1796478032061,
+      "updatedAt": 1796478034092,
+      "createdBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "updatedBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "alpha": 100,
+      "zIndex": 18,
+      "rotation": 0,
+      "groupIds": [],
+      "isLocked": false,
+      "isDeleted": false,
+      "isDTO": true,
+      "points": [],
+      "style": {
+        "ss": "s",
+        "sc": "#3A3A3A",
+        "sw": 2,
+        "fc": "transparent",
+        "fs": "s",
+        "lst": 0,
+        "let": 0,
+        "lt": "a",
+        "lsc": 1
+      },
+      "tipPoints": {
+        "start": {
+          "position": {
+            "x": 283.8436480388566,
+            "y": -363.65055259043163
+          },
+          "absolutePosition": {
+            "x": 283.8436480388566,
+            "y": -363.65055259043163
+          }
+        },
+        "end": {
+          "snappedToEdge": false,
+          "position": {
+            "x": 281.58832979776923,
+            "y": 281.3557099421444
+          },
+          "absolutePosition": {
+            "x": 281.58832979776923,
+            "y": 281.3557099421444
+          }
+        }
+      }
+    },
+    {
+      "id": "eaBSQ7Xl9J4Va3yu8BTCT",
+      "type": "text",
+      "schema": 2,
+      "position": {
+        "x": 31.963682437480372,
+        "y": -453.7855671416927
+      },
+      "size": {
+        "width": 208,
+        "height": 79.2
+      },
+      "version": 90,
+      "versionNonce": 694920100,
+      "createdAt": 1796478055962,
+      "updatedAt": 1796487618787,
+      "createdBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "updatedBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "alpha": 100,
+      "zIndex": 19,
+      "rotation": 0,
+      "groupIds": [],
+      "isLocked": false,
+      "isDeleted": false,
+      "isDTO": true,
+      "text": "<p>Скорее всего</p><p>не используем</p>",
+      "style": {
+        "tc": "#272727",
+        "tff": "EB Garamond, Segoe UI Emoji",
+        "tfs": 36,
+        "ta": "m"
+      }
+    },
+    {
+      "id": "HZ6UhQnQWiIzsEdNjkIjp",
+      "type": "sticker",
+      "schema": 2,
+      "position": {
+        "x": -25.45053921076288,
+        "y": -363.86583917753217
+      },
+      "size": {
+        "width": 103.9391832893408,
+        "height": 103.9391832893408
+      },
+      "version": 87,
+      "versionNonce": 1231182500,
+      "createdAt": 1796478155698,
+      "updatedAt": 1796478182656,
+      "createdBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "updatedBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "alpha": 100,
+      "zIndex": 20,
+      "rotation": 0,
+      "groupIds": [],
+      "isLocked": false,
+      "isDeleted": false,
+      "isDTO": true,
+      "text": "<p>&gt;21dt</p><p>ускоряется до скорости пакмана</p>",
+      "style": {
+        "tc": "#3A3A3A",
+        "tff": "EB Garamond, Segoe UI Emoji",
+        "tfs": 19,
+        "tfsa": true,
+        "ta": "m",
+        "tva": "m",
+        "fc": "#FFA191",
+        "fs": "s"
+      },
+      "isAuthorVisible": false
+    },
+    {
+      "id": "ACQqXiyiaeAwv-dLVbhcB",
+      "type": "line",
+      "schema": 2,
+      "position": {
+        "x": -84.57742397729356,
+        "y": -311.89624753286176
+      },
+      "size": {
+        "width": 59.12688476653068,
+        "height": 0.7705714224057374
+      },
+      "version": 26,
+      "versionNonce": 889646364,
+      "createdAt": 1796478220641,
+      "updatedAt": 1796478220890,
+      "createdBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "updatedBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "alpha": 100,
+      "zIndex": 22,
+      "rotation": 0,
+      "groupIds": [],
+      "isLocked": false,
+      "isDeleted": false,
+      "isDTO": true,
+      "points": [],
+      "style": {
+        "ss": "s",
+        "sc": "#3A3A3A",
+        "sw": 2,
+        "fc": "transparent",
+        "fs": "s",
+        "lst": 0,
+        "let": 2,
+        "lt": "c",
+        "lsc": 1
+      },
+      "tipPoints": {
+        "start": {
+          "boundToId": "qRSZUcRDBfs0zBqLgBoJ-",
+          "position": {
+            "x": 1,
+            "y": 0.5
+          },
+          "absolutePosition": {
+            "x": -84.57742397729356,
+            "y": -311.125676110456
+          },
+          "snappedToEdge": true
+        },
+        "end": {
+          "boundToId": "HZ6UhQnQWiIzsEdNjkIjp",
+          "position": {
+            "x": 0,
+            "y": 0.5
+          },
+          "absolutePosition": {
+            "x": -25.45053921076288,
+            "y": -311.89624753286176
+          },
+          "snappedToEdge": true
+        }
+      }
+    },
+    {
+      "id": "y69yvLHT-SGhi0pErceMR",
+      "type": "sticker",
+      "schema": 2,
+      "position": {
+        "x": 133.37175159750151,
+        "y": -362.5944497046977
+      },
+      "size": {
+        "width": 103.9391832893408,
+        "height": 103.9391832893408
+      },
+      "version": 87,
+      "versionNonce": 520581020,
+      "createdAt": 1796478230159,
+      "updatedAt": 1796478251164,
+      "createdBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "updatedBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "alpha": 100,
+      "zIndex": 23,
+      "rotation": 0,
+      "groupIds": [],
+      "isLocked": false,
+      "isDeleted": false,
+      "isDTO": true,
+      "text": "<p>&gt;11dt</p><p>скорость выше скорости пакмана</p>",
+      "style": {
+        "tc": "#3A3A3A",
+        "tff": "EB Garamond, Segoe UI Emoji",
+        "tfs": 17,
+        "tfsa": true,
+        "ta": "m",
+        "tva": "m",
+        "fc": "#FFA191",
+        "fs": "s"
+      },
+      "isAuthorVisible": false
+    },
+    {
+      "id": "v_yPlmO8XvspUmOLYFm-i",
+      "type": "line",
+      "schema": 2,
+      "position": {
+        "x": 78.48864407857792,
+        "y": -311.89624753286176
+      },
+      "size": {
+        "width": 54.883107518923595,
+        "height": 1.2713894728344712
+      },
+      "version": 19,
+      "versionNonce": 276578332,
+      "createdAt": 1796478256892,
+      "updatedAt": 1796478257022,
+      "createdBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "updatedBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "alpha": 100,
+      "zIndex": 24,
+      "rotation": 0,
+      "groupIds": [],
+      "isLocked": false,
+      "isDeleted": false,
+      "isDTO": true,
+      "points": [],
+      "style": {
+        "ss": "s",
+        "sc": "#3A3A3A",
+        "sw": 2,
+        "fc": "transparent",
+        "fs": "s",
+        "lst": 0,
+        "let": 2,
+        "lt": "c",
+        "lsc": 1
+      },
+      "tipPoints": {
+        "start": {
+          "boundToId": "HZ6UhQnQWiIzsEdNjkIjp",
+          "position": {
+            "x": 1,
+            "y": 0.5
+          },
+          "absolutePosition": {
+            "x": 78.48864407857792,
+            "y": -311.89624753286176
+          },
+          "snappedToEdge": true
+        },
+        "end": {
+          "boundToId": "y69yvLHT-SGhi0pErceMR",
+          "position": {
+            "x": 0,
+            "y": 0.5
+          },
+          "absolutePosition": {
+            "x": 133.37175159750151,
+            "y": -310.6248580600273
+          },
+          "snappedToEdge": true
+        }
+      }
+    },
+    {
+      "id": "ZndhH2jnn3IgiHBqNFDz3",
+      "type": "sticker",
+      "schema": 2,
+      "position": {
+        "x": 364.27044172057737,
+        "y": 109.63716847880832
+      },
+      "size": {
+        "width": 43.437200861226366,
+        "height": 43.437200861226366
+      },
+      "version": 191,
+      "versionNonce": 375949220,
+      "createdAt": 1796478294098,
+      "updatedAt": 1796487589077,
+      "createdBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "updatedBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "alpha": 100,
+      "zIndex": 25,
+      "rotation": 0,
+      "groupIds": [],
+      "isLocked": false,
+      "isDeleted": false,
+      "isDTO": true,
+      "text": "<p>90dt</p>",
+      "style": {
+        "tc": "#3A3A3A",
+        "tff": "EB Garamond, Segoe UI Emoji",
+        "tfs": 21,
+        "tfsa": true,
+        "ta": "m",
+        "tva": "m",
+        "fc": "#F5F5F5",
+        "fs": "s"
+      },
+      "isAuthorVisible": false
+    },
+    {
+      "id": "m-iLyLjMKQR5dUhdsAQFs",
+      "type": "sticker",
+      "schema": 2,
+      "position": {
+        "x": 1673.2146828774926,
+        "y": -169.6182174955627
+      },
+      "size": {
+        "width": 138.19003418629683,
+        "height": 138.19003418629683
+      },
+      "version": 379,
+      "versionNonce": 415135524,
+      "createdAt": 1796479269357,
+      "updatedAt": 1796479430478,
+      "createdBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "updatedBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "alpha": 100,
+      "zIndex": 27,
+      "rotation": 0,
+      "groupIds": [],
+      "isLocked": false,
+      "isDeleted": false,
+      "isDTO": true,
+      "text": "<p>После того, как пакман потерял жизнь</p>",
+      "style": {
+        "tc": "#3A3A3A",
+        "tff": "EB Garamond, Segoe UI Emoji",
+        "tfs": 25,
+        "tfsa": true,
+        "ta": "m",
+        "tva": "m",
+        "fc": "#F5F5F5",
+        "fs": "s"
+      },
+      "isAuthorVisible": false
+    },
+    {
+      "id": "tCcEHhvXifA-Bl7aDKgj9",
+      "type": "sticker",
+      "schema": 2,
+      "position": {
+        "x": 1673.1607126099907,
+        "y": -31.893551321865402
+      },
+      "size": {
+        "width": 138.19003418629683,
+        "height": 138.19003418629683
+      },
+      "version": 428,
+      "versionNonce": 170482844,
+      "createdAt": 1796479297110,
+      "updatedAt": 1796488424541,
+      "createdBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "updatedBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "alpha": 100,
+      "zIndex": 28,
+      "rotation": 0,
+      "groupIds": [],
+      "isLocked": false,
+      "isDeleted": false,
+      "isDTO": true,
+      "text": "<p>все призраки переходят в обычный режим и по очереди выходят из дома</p>",
+      "style": {
+        "tc": "#3A3A3A",
+        "tff": "EB Garamond, Segoe UI Emoji",
+        "tfs": 18,
+        "tfsa": true,
+        "ta": "m",
+        "tva": "m",
+        "fc": "#F5F5F5",
+        "fs": "s"
+      },
+      "isAuthorVisible": false
+    },
+    {
+      "id": "2ezqg6Iv1rB6lfa2DRGRO",
+      "type": "sticker",
+      "schema": 2,
+      "position": {
+        "x": 1645.5737400137805,
+        "y": -390.1115917894235
+      },
+      "size": {
+        "width": 140,
+        "height": 140
+      },
+      "version": 390,
+      "versionNonce": 1473968036,
+      "createdAt": 1796479438794,
+      "updatedAt": 1796479464420,
+      "createdBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "updatedBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "alpha": 100,
+      "zIndex": 29,
+      "rotation": 0,
+      "groupIds": [],
+      "isLocked": false,
+      "isDeleted": false,
+      "isDTO": true,
+      "text": "<p>Идут, пока с 2х сторон стены</p>",
+      "style": {
+        "tc": "#3A3A3A",
+        "tff": "EB Garamond, Segoe UI Emoji",
+        "tfs": 28,
+        "tfsa": true,
+        "ta": "m",
+        "tva": "m",
+        "fc": "#F5F5F5",
+        "fs": "s"
+      },
+      "isAuthorVisible": false
+    },
+    {
+      "id": "YBxgjmMZi9BA2qrjisTi2",
+      "type": "sticker",
+      "schema": 2,
+      "position": {
+        "x": 125.43197847890474,
+        "y": -184.22419703234846
+      },
+      "size": {
+        "width": 103.99999979296877,
+        "height": 103.99999979296877
+      },
+      "version": 148,
+      "versionNonce": 150525476,
+      "createdAt": 1796479552893,
+      "updatedAt": 1796479697013,
+      "createdBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "updatedBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "alpha": 100,
+      "zIndex": 31,
+      "rotation": 0,
+      "groupIds": [],
+      "isLocked": false,
+      "isDeleted": false,
+      "isDTO": true,
+      "text": "<p>В этой механике присутствует переполнение, которое нужно учитывать</p>",
+      "style": {
+        "tc": "#3A3A3A",
+        "tff": "EB Garamond, Segoe UI Emoji",
+        "tfs": 14,
+        "tfsa": true,
+        "ta": "m",
+        "tva": "m",
+        "fc": "#FFBAC6",
+        "fs": "s"
+      },
+      "isAuthorVisible": false
+    },
+    {
+      "id": "X5tGu6-RiR8UGxCljk-QI",
+      "type": "sticker",
+      "schema": 2,
+      "position": {
+        "x": 20.531690476819435,
+        "y": -183.8314148742848
+      },
+      "size": {
+        "width": 103.99999979296877,
+        "height": 103.99999979296877
+      },
+      "version": 60,
+      "versionNonce": 136952988,
+      "createdAt": 1796479671792,
+      "updatedAt": 1796479671795,
+      "createdBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "updatedBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "alpha": 100,
+      "zIndex": 32,
+      "rotation": 0,
+      "groupIds": [],
+      "isLocked": false,
+      "isDeleted": false,
+      "isDTO": true,
+      "text": "<p>Смещается на 4 тайла от Пакмана в направлении, в котором он двигается в данный момент</p>",
+      "style": {
+        "tc": "#3A3A3A",
+        "tff": "EB Garamond, Segoe UI Emoji",
+        "tfs": 13,
+        "tfsa": true,
+        "ta": "m",
+        "tva": "m",
+        "fc": "#FFBAC6",
+        "fs": "s"
+      },
+      "isAuthorVisible": false
+    },
+    {
+      "id": "HiqCj9C5LaN6zflNZNVfy",
+      "type": "sticker",
+      "schema": 2,
+      "position": {
+        "x": 590.8825167045994,
+        "y": -363.2111897590095
+      },
+      "size": {
+        "width": 104,
+        "height": 104
+      },
+      "version": 145,
+      "versionNonce": 1664541348,
+      "createdAt": 1796480010121,
+      "updatedAt": 1796480039034,
+      "createdBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "updatedBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "alpha": 100,
+      "zIndex": 33,
+      "rotation": 0,
+      "groupIds": [],
+      "isLocked": false,
+      "isDeleted": false,
+      "isDTO": true,
+      "text": "<p>Двигается к точке ближайшего перекрестка к пакману</p>",
+      "style": {
+        "tc": "#3A3A3A",
+        "tff": "EB Garamond, Segoe UI Emoji",
+        "tfs": 17,
+        "tfsa": true,
+        "ta": "m",
+        "tva": "m",
+        "fc": "#FFA191",
+        "fs": "s"
+      },
+      "isAuthorVisible": false
+    },
+    {
+      "id": "jgEFzViBh7LUnFLbEk-EI",
+      "type": "sticker",
+      "schema": 2,
+      "position": {
+        "x": -264.28126464040395,
+        "y": -47.79312783023757
+      },
+      "size": {
+        "width": 88.73091859612089,
+        "height": 88.73091859612089
+      },
+      "version": 493,
+      "versionNonce": 236783772,
+      "createdAt": 1796480256488,
+      "updatedAt": 1796480307274,
+      "createdBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "updatedBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "alpha": 100,
+      "zIndex": 34,
+      "rotation": 0,
+      "groupIds": [],
+      "isLocked": false,
+      "isDeleted": false,
+      "isDTO": true,
+      "text": "<p>pacman = текущее местоположение пакмана</p>",
+      "style": {
+        "tc": "#3A3A3A",
+        "tff": "EB Garamond, Segoe UI Emoji",
+        "tfs": 11,
+        "tfsa": true,
+        "ta": "m",
+        "tva": "m",
+        "fc": "#90DCF9",
+        "fs": "s"
+      },
+      "isAuthorVisible": false
+    },
+    {
+      "id": "2E4qbAZEZyfK0phk0bthS",
+      "type": "sticker",
+      "schema": 2,
+      "position": {
+        "x": -264.21991829702796,
+        "y": 41.98511969525282
+      },
+      "size": {
+        "width": 88.73091859612089,
+        "height": 88.73091859612089
+      },
+      "version": 246,
+      "versionNonce": 881483556,
+      "createdAt": 1796480314151,
+      "updatedAt": 1796480314154,
+      "createdBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "updatedBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "alpha": 100,
+      "zIndex": 35,
+      "rotation": 0,
+      "groupIds": [],
+      "isLocked": false,
+      "isDeleted": false,
+      "isDTO": true,
+      "text": "<p>blinky = текущее местоположение блинки</p>",
+      "style": {
+        "tc": "#3A3A3A",
+        "tff": "EB Garamond, Segoe UI Emoji",
+        "tfs": 11,
+        "tfsa": true,
+        "ta": "m",
+        "tva": "m",
+        "fc": "#90DCF9",
+        "fs": "s"
+      },
+      "isAuthorVisible": false
+    },
+    {
+      "id": "1XsXPKiqr6wu4JkCpT5bD",
+      "type": "sticker",
+      "schema": 2,
+      "position": {
+        "x": -153.39335035969887,
+        "y": -6.775196682008005
+      },
+      "size": {
+        "width": 88.73091859612089,
+        "height": 88.73091859612089
+      },
+      "version": 356,
+      "versionNonce": 1999213852,
+      "createdAt": 1796480376872,
+      "updatedAt": 1796480655665,
+      "createdBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "updatedBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "alpha": 100,
+      "zIndex": 36,
+      "rotation": 0,
+      "groupIds": [],
+      "isLocked": false,
+      "isDeleted": false,
+      "isDTO": true,
+      "text": "<p>dt_pacman = pacman + 2тайла в направлении движения</p>",
+      "style": {
+        "tc": "#3A3A3A",
+        "tff": "EB Garamond, Segoe UI Emoji",
+        "tfs": 14,
+        "tfsa": true,
+        "ta": "m",
+        "tva": "m",
+        "fc": "#90DCF9",
+        "fs": "s"
+      },
+      "isAuthorVisible": false
+    },
+    {
+      "id": "ep_t0LoV3xfWcSHkyMroC",
+      "type": "sticker",
+      "schema": 2,
+      "position": {
+        "x": -46.98261644564428,
+        "y": -6.953756214017815
+      },
+      "size": {
+        "width": 88.73091859612089,
+        "height": 88.73091859612089
+      },
+      "version": 320,
+      "versionNonce": 1873018396,
+      "createdAt": 1796480437061,
+      "updatedAt": 1796480650588,
+      "createdBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "updatedBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "alpha": 100,
+      "zIndex": 37,
+      "rotation": 0,
+      "groupIds": [],
+      "isLocked": false,
+      "isDeleted": false,
+      "isDTO": true,
+      "text": "<p>dt_blinky = dist(blinky, dt_pacman)</p>",
+      "style": {
+        "tc": "#3A3A3A",
+        "tff": "EB Garamond, Segoe UI Emoji",
+        "tfs": 17,
+        "tfsa": true,
+        "ta": "m",
+        "tva": "m",
+        "fc": "#90DCF9",
+        "fs": "s"
+      },
+      "isAuthorVisible": false
+    },
+    {
+      "id": "D-yEb-DswS8pl4j211tye",
+      "type": "sticker",
+      "schema": 2,
+      "position": {
+        "x": 59.42811745642592,
+        "y": -7.427682423877457
+      },
+      "size": {
+        "width": 88.73091859612089,
+        "height": 88.73091859612089
+      },
+      "version": 257,
+      "versionNonce": 269513636,
+      "createdAt": 1796480499174,
+      "updatedAt": 1796480714266,
+      "createdBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "updatedBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "alpha": 100,
+      "zIndex": 38,
+      "rotation": 0,
+      "groupIds": [],
+      "isLocked": false,
+      "isDeleted": false,
+      "isDTO": true,
+      "text": "<p>dt_inky = dt_blinky*2</p>",
+      "style": {
+        "tc": "#3A3A3A",
+        "tff": "EB Garamond, Segoe UI Emoji",
+        "tfs": 17,
+        "tfsa": true,
+        "ta": "m",
+        "tva": "m",
+        "fc": "#90DCF9",
+        "fs": "s"
+      },
+      "isAuthorVisible": false
+    },
+    {
+      "id": "nBZd2G062qoqPw6_zS_4Y",
+      "type": "text",
+      "schema": 2,
+      "position": {
+        "x": 176.5812002916973,
+        "y": 21.12748059620275
+      },
+      "size": {
+        "width": 73,
+        "height": 30.800000000000004
+      },
+      "version": 293,
+      "versionNonce": 1905940004,
+      "createdAt": 1796480752492,
+      "updatedAt": 1796480917106,
+      "createdBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "updatedBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "alpha": 100,
+      "zIndex": 40,
+      "rotation": 0,
+      "groupIds": [],
+      "isLocked": false,
+      "isDeleted": false,
+      "isDTO": true,
+      "text": "<p>точка, куда</p><p>нацелен Inky</p>",
+      "style": {
+        "tc": "#272727",
+        "tff": "EB Garamond, Segoe UI Emoji",
+        "tfs": 14,
+        "ta": "m"
+      }
+    },
+    {
+      "id": "mSrF2olxJYf99M03WKLIt",
+      "type": "line",
+      "schema": 2,
+      "position": {
+        "x": -64.66243176357798,
+        "y": 37.41170308404263
+      },
+      "size": {
+        "width": 17.679815317933702,
+        "height": 0.1785595320098139
+      },
+      "version": 81,
+      "versionNonce": 173008420,
+      "createdAt": 1796480848831,
+      "updatedAt": 1796480905734,
+      "createdBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "updatedBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "alpha": 100,
+      "zIndex": 41,
+      "rotation": 0,
+      "groupIds": [],
+      "isLocked": false,
+      "isDeleted": false,
+      "isDTO": true,
+      "points": [],
+      "style": {
+        "ss": "s",
+        "sc": "#3A3A3A",
+        "sw": 2,
+        "fc": "transparent",
+        "fs": "s",
+        "lst": 0,
+        "let": 2,
+        "lt": "c",
+        "lsc": 1
+      },
+      "tipPoints": {
+        "start": {
+          "boundToId": "1XsXPKiqr6wu4JkCpT5bD",
+          "position": {
+            "x": 1,
+            "y": 0.5
+          },
+          "absolutePosition": {
+            "x": -64.66243176357798,
+            "y": 37.59026261605244
+          },
+          "snappedToEdge": true
+        },
+        "end": {
+          "boundToId": "ep_t0LoV3xfWcSHkyMroC",
+          "position": {
+            "x": 0,
+            "y": 0.5
+          },
+          "absolutePosition": {
+            "x": -46.98261644564428,
+            "y": 37.41170308404263
+          },
+          "snappedToEdge": true
+        }
+      }
+    },
+    {
+      "id": "YcjtRf2CNHD4a2A0mcDt4",
+      "type": "line",
+      "schema": 2,
+      "position": {
+        "x": 41.748302150476604,
+        "y": 36.93777687418299
+      },
+      "size": {
+        "width": 17.67981530594932,
+        "height": 0.4739262098596413
+      },
+      "version": 86,
+      "versionNonce": 1599663132,
+      "createdAt": 1796480855785,
+      "updatedAt": 1796480905734,
+      "createdBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "updatedBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "alpha": 100,
+      "zIndex": 42,
+      "rotation": 0,
+      "groupIds": [],
+      "isLocked": false,
+      "isDeleted": false,
+      "isDTO": true,
+      "points": [],
+      "style": {
+        "ss": "s",
+        "sc": "#3A3A3A",
+        "sw": 2,
+        "fc": "transparent",
+        "fs": "s",
+        "lst": 0,
+        "let": 2,
+        "lt": "c",
+        "lsc": 1
+      },
+      "tipPoints": {
+        "start": {
+          "boundToId": "ep_t0LoV3xfWcSHkyMroC",
+          "position": {
+            "x": 1,
+            "y": 0.5
+          },
+          "absolutePosition": {
+            "x": 41.748302150476604,
+            "y": 37.41170308404263
+          },
+          "snappedToEdge": true
+        },
+        "end": {
+          "boundToId": "D-yEb-DswS8pl4j211tye",
+          "position": {
+            "x": 0,
+            "y": 0.5
+          },
+          "absolutePosition": {
+            "x": 59.42811745642592,
+            "y": 36.93777687418299
+          },
+          "snappedToEdge": true
+        }
+      }
+    },
+    {
+      "id": "PjjC2Fn0l4BdGBDWxOrx-",
+      "type": "line",
+      "schema": 2,
+      "position": {
+        "x": -175.55034604428306,
+        "y": -3.4276685321771296
+      },
+      "size": {
+        "width": 22.15699568458419,
+        "height": 41.01793114822957
+      },
+      "version": 97,
+      "versionNonce": 431676068,
+      "createdAt": 1796480862268,
+      "updatedAt": 1796480905734,
+      "createdBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "updatedBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "alpha": 100,
+      "zIndex": 43,
+      "rotation": 0,
+      "groupIds": [],
+      "isLocked": false,
+      "isDeleted": false,
+      "isDTO": true,
+      "points": [],
+      "style": {
+        "ss": "s",
+        "sc": "#3A3A3A",
+        "sw": 2,
+        "fc": "transparent",
+        "fs": "s",
+        "lst": 0,
+        "let": 2,
+        "lt": "c",
+        "lsc": 1
+      },
+      "tipPoints": {
+        "start": {
+          "boundToId": "jgEFzViBh7LUnFLbEk-EI",
+          "position": {
+            "x": 1,
+            "y": 0.5
+          },
+          "absolutePosition": {
+            "x": -175.55034604428306,
+            "y": -3.4276685321771296
+          },
+          "snappedToEdge": true
+        },
+        "end": {
+          "boundToId": "1XsXPKiqr6wu4JkCpT5bD",
+          "position": {
+            "x": 0,
+            "y": 0.5
+          },
+          "absolutePosition": {
+            "x": -153.39335035969887,
+            "y": 37.59026261605244
+          },
+          "snappedToEdge": true
+        }
+      }
+    },
+    {
+      "id": "IF6w7RqykyRDv-J151gog",
+      "type": "line",
+      "schema": 2,
+      "position": {
+        "x": -175.48899970090707,
+        "y": 37.59026261605244
+      },
+      "size": {
+        "width": 22.0956493412082,
+        "height": 48.76031637726082
+      },
+      "version": 93,
+      "versionNonce": 401641884,
+      "createdAt": 1796480867269,
+      "updatedAt": 1796480905734,
+      "createdBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "updatedBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "alpha": 100,
+      "zIndex": 44,
+      "rotation": 0,
+      "groupIds": [],
+      "isLocked": false,
+      "isDeleted": false,
+      "isDTO": true,
+      "points": [],
+      "style": {
+        "ss": "s",
+        "sc": "#3A3A3A",
+        "sw": 2,
+        "fc": "transparent",
+        "fs": "s",
+        "lst": 0,
+        "let": 2,
+        "lt": "c",
+        "lsc": 1
+      },
+      "tipPoints": {
+        "start": {
+          "boundToId": "2E4qbAZEZyfK0phk0bthS",
+          "position": {
+            "x": 1,
+            "y": 0.5
+          },
+          "absolutePosition": {
+            "x": -175.48899970090707,
+            "y": 86.35057899331326
+          },
+          "snappedToEdge": true
+        },
+        "end": {
+          "boundToId": "1XsXPKiqr6wu4JkCpT5bD",
+          "position": {
+            "x": 0,
+            "y": 0.5
+          },
+          "absolutePosition": {
+            "x": -153.39335035969887,
+            "y": 37.59026261605244
+          },
+          "snappedToEdge": true
+        }
+      }
+    },
+    {
+      "id": "FrLXs4NPImQeT1QR92vIy",
+      "type": "line",
+      "schema": 2,
+      "position": {
+        "x": 148.1590360525468,
+        "y": 36.52748059620275
+      },
+      "size": {
+        "width": 28.422164239150476,
+        "height": 0.4102962779802368
+      },
+      "version": 21,
+      "versionNonce": 977593252,
+      "createdAt": 1796480914369,
+      "updatedAt": 1796480917106,
+      "createdBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "updatedBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "alpha": 100,
+      "zIndex": 46,
+      "rotation": 0,
+      "groupIds": [],
+      "isLocked": false,
+      "isDeleted": false,
+      "isDTO": true,
+      "points": [],
+      "style": {
+        "ss": "s",
+        "sc": "#3A3A3A",
+        "sw": 2,
+        "fc": "transparent",
+        "fs": "s",
+        "lst": 0,
+        "let": 2,
+        "lt": "c",
+        "lsc": 1
+      },
+      "tipPoints": {
+        "start": {
+          "boundToId": "D-yEb-DswS8pl4j211tye",
+          "position": {
+            "x": 1,
+            "y": 0.5
+          },
+          "absolutePosition": {
+            "x": 148.1590360525468,
+            "y": 36.93777687418299
+          },
+          "snappedToEdge": true
+        },
+        "end": {
+          "boundToId": "nBZd2G062qoqPw6_zS_4Y",
+          "position": {
+            "x": 0,
+            "y": 0.5
+          },
+          "absolutePosition": {
+            "x": 176.5812002916973,
+            "y": 36.52748059620275
+          },
+          "snappedToEdge": true
+        }
+      }
+    },
+    {
+      "id": "tTPMybAf-xFzKpg5IE3o4",
+      "type": "text",
+      "schema": 2,
+      "position": {
+        "x": -142.4566820418855,
+        "y": 96.20501393558955
+      },
+      "size": {
+        "width": 280,
+        "height": 19.8
+      },
+      "version": 94,
+      "versionNonce": 1433126180,
+      "createdAt": 1796481582091,
+      "updatedAt": 1796481615478,
+      "createdBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "updatedBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "alpha": 100,
+      "zIndex": 47,
+      "rotation": 0,
+      "groupIds": [],
+      "isLocked": false,
+      "isDeleted": false,
+      "isDTO": true,
+      "text": "<p><strong>!</strong>также важно учитывать переполнение</p>",
+      "style": {
+        "tc": "#272727",
+        "tff": "EB Garamond, Segoe UI Emoji",
+        "tfs": 18,
+        "ta": "m"
+      }
+    },
+    {
+      "id": "S0eMpAPhaEQP7gfHqeDvM",
+      "type": "sticker",
+      "schema": 2,
+      "position": {
+        "x": 538.6391513368961,
+        "y": 177.07819832713506
+      },
+      "size": {
+        "width": 103.99999979296877,
+        "height": 103.99999979296877
+      },
+      "version": 190,
+      "versionNonce": 1272774052,
+      "createdAt": 1796482015082,
+      "updatedAt": 1796482438184,
+      "createdBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "updatedBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "alpha": 100,
+      "zIndex": 49,
+      "rotation": 0,
+      "groupIds": [],
+      "isLocked": false,
+      "isDeleted": false,
+      "isDTO": true,
+      "text": "<p>Есть собственный угол (левый нижний), где он тусуется</p>",
+      "style": {
+        "tc": "#3A3A3A",
+        "tff": "EB Garamond, Segoe UI Emoji",
+        "tfs": 17,
+        "tfsa": true,
+        "ta": "m",
+        "tva": "m",
+        "fc": "#FFD08B",
+        "fs": "s"
+      },
+      "isAuthorVisible": false
+    },
+    {
+      "id": "aoZnLyAc6PZfLUKip7N3d",
+      "type": "text",
+      "schema": 2,
+      "position": {
+        "x": 519.4110028885524,
+        "y": -442.65259731809056
+      },
+      "size": {
+        "width": 160,
+        "height": 79.2
+      },
+      "version": 95,
+      "versionNonce": 1536385564,
+      "createdAt": 1796482090936,
+      "updatedAt": 1796483464271,
+      "createdBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "updatedBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "alpha": 100,
+      "zIndex": 50,
+      "rotation": 0,
+      "groupIds": [],
+      "isLocked": false,
+      "isDeleted": false,
+      "isDTO": true,
+      "text": "<p>Base mode</p><p>7sec -&gt; 5sec</p>",
+      "style": {
+        "tc": "#272727",
+        "tff": "EB Garamond, Segoe UI Emoji",
+        "tfs": 36,
+        "ta": "m"
+      }
+    },
+    {
+      "id": "ocUfh9OtfQnKt-Ohs8brE",
+      "type": "sticker",
+      "schema": 2,
+      "position": {
+        "x": 503.99999968622626,
+        "y": -114.50984627915223
+      },
+      "size": {
+        "width": 174.21878723577237,
+        "height": 174.21878723577237
+      },
+      "version": 144,
+      "versionNonce": 516752924,
+      "createdAt": 1796482560581,
+      "updatedAt": 1796482671752,
+      "createdBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "updatedBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "alpha": 100,
+      "zIndex": 51,
+      "rotation": 0,
+      "groupIds": [],
+      "isLocked": false,
+      "isDeleted": false,
+      "isDTO": true,
+      "text": "<p>Хаотичное движение</p>",
+      "style": {
+        "tc": "#3A3A3A",
+        "tff": "EB Garamond, Segoe UI Emoji",
+        "tfs": 35,
+        "tfsa": true,
+        "ta": "m",
+        "tva": "m",
+        "fc": "#c8cce0",
+        "fs": "s"
+      },
+      "isAuthorVisible": false
+    },
+    {
+      "id": "NnzU_bcnUK-HYD1PSKCtX",
+      "type": "text",
+      "schema": 2,
+      "position": {
+        "x": 818.9325917361358,
+        "y": -441.7858609744466
+      },
+      "size": {
+        "width": 164,
+        "height": 79.2
+      },
+      "version": 136,
+      "versionNonce": 265226788,
+      "createdAt": 1796482747891,
+      "updatedAt": 1796483387714,
+      "createdBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "updatedBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "alpha": 100,
+      "zIndex": 52,
+      "rotation": 0,
+      "groupIds": [],
+      "isLocked": false,
+      "isDeleted": false,
+      "isDTO": true,
+      "text": "<p>Hunt mode</p><p>20sec</p>",
+      "style": {
+        "tc": "#272727",
+        "tff": "EB Garamond, Segoe UI Emoji",
+        "tfs": 36,
+        "ta": "m"
+      }
+    },
+    {
+      "id": "h-w_mw89kPc4NoTyohrG5",
+      "type": "sticker",
+      "schema": 2,
+      "position": {
+        "x": 775.2187867349486,
+        "y": -254.87691999537722
+      },
+      "size": {
+        "width": 251.1911672891389,
+        "height": 251.1911672891389
+      },
+      "version": 406,
+      "versionNonce": 1561467548,
+      "createdAt": 1796482818459,
+      "updatedAt": 1796482917456,
+      "createdBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "updatedBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "alpha": 100,
+      "zIndex": 54,
+      "rotation": 0,
+      "groupIds": [],
+      "isLocked": false,
+      "isDeleted": false,
+      "isDTO": true,
+      "text": "<p>Преследование</p>",
+      "style": {
+        "tc": "#3A3A3A",
+        "tff": "EB Garamond, Segoe UI Emoji",
+        "tfs": 36,
+        "tfsa": true,
+        "ta": "m",
+        "tva": "m",
+        "fc": "#dabdc6",
+        "fs": "s"
+      },
+      "isAuthorVisible": false
+    },
+    {
+      "id": "znh2AV0I6EQHUGMwFaCrb",
+      "type": "sticker",
+      "schema": 2,
+      "position": {
+        "x": 709.4223939586734,
+        "y": 164.99999974978834
+      },
+      "size": {
+        "width": 127.79813172246408,
+        "height": 127.79813172246408
+      },
+      "version": 314,
+      "versionNonce": 1139832612,
+      "createdAt": 1796482944714,
+      "updatedAt": 1796482993733,
+      "createdBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "updatedBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "alpha": 100,
+      "zIndex": 55,
+      "rotation": 0,
+      "groupIds": [],
+      "isLocked": false,
+      "isDeleted": false,
+      "isDTO": true,
+      "text": "<p>Преследует только до момента, пока не будет в радиусе 8 тайлов</p>",
+      "style": {
+        "tc": "#3A3A3A",
+        "tff": "EB Garamond, Segoe UI Emoji",
+        "tfs": 17,
+        "tfsa": true,
+        "ta": "m",
+        "tva": "m",
+        "fc": "#FFD08B",
+        "fs": "s"
+      },
+      "isAuthorVisible": false
+    },
+    {
+      "id": "GLgI0Tqxo0bKa9AvQLxGW",
+      "type": "sticker",
+      "schema": 2,
+      "position": {
+        "x": 837.2225577615387,
+        "y": 165.62732557559607
+      },
+      "size": {
+        "width": 127.79813172246408,
+        "height": 127.79813172246408
+      },
+      "version": 276,
+      "versionNonce": 181468444,
+      "createdAt": 1796483001876,
+      "updatedAt": 1796483055667,
+      "createdBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "updatedBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "alpha": 100,
+      "zIndex": 56,
+      "rotation": 0,
+      "groupIds": [],
+      "isLocked": false,
+      "isDeleted": false,
+      "isDTO": true,
+      "text": "<p>от пакмана на момент начала охоты. Далее разворачивается и идёт обратно в угол</p>",
+      "style": {
+        "tc": "#3A3A3A",
+        "tff": "EB Garamond, Segoe UI Emoji",
+        "tfs": 17,
+        "tfsa": true,
+        "ta": "m",
+        "tva": "m",
+        "fc": "#FFD08B",
+        "fs": "s"
+      },
+      "isAuthorVisible": false
+    },
+    {
+      "id": "KTkhBHfH28L22DvIv1Gi9",
+      "type": "sticker",
+      "schema": 2,
+      "position": {
+        "x": 962.2028169586968,
+        "y": 165.64381294320674
+      },
+      "size": {
+        "width": 127.79813172246408,
+        "height": 127.79813172246408
+      },
+      "version": 220,
+      "versionNonce": 77460132,
+      "createdAt": 1796483300442,
+      "updatedAt": 1796483341407,
+      "createdBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "updatedBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "alpha": 100,
+      "zIndex": 57,
+      "rotation": 0,
+      "groupIds": [],
+      "isLocked": false,
+      "isDeleted": false,
+      "isDTO": true,
+      "text": "<p>Когда приходит в угол, стоит 3sec и идёт снова к пакману</p>",
+      "style": {
+        "tc": "#3A3A3A",
+        "tff": "EB Garamond, Segoe UI Emoji",
+        "tfs": 18,
+        "tfsa": true,
+        "ta": "m",
+        "tva": "m",
+        "fc": "#FFD08B",
+        "fs": "s"
+      },
+      "isAuthorVisible": false
+    },
+    {
+      "id": "IWlqQqQvLCRiyehM9SCAY",
+      "type": "text",
+      "schema": 2,
+      "position": {
+        "x": 1268.4623652562482,
+        "y": -441.86484699389314
+      },
+      "size": {
+        "width": 158,
+        "height": 79.2
+      },
+      "version": 76,
+      "versionNonce": 656147612,
+      "createdAt": 1796483658925,
+      "updatedAt": 1796485940744,
+      "createdBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "updatedBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "alpha": 100,
+      "zIndex": 58,
+      "rotation": 0,
+      "groupIds": [],
+      "isLocked": false,
+      "isDeleted": false,
+      "isDTO": true,
+      "text": "<p>Scare mode</p><p>6sec</p>",
+      "style": {
+        "tc": "#272727",
+        "tff": "EB Garamond, Segoe UI Emoji",
+        "tfs": 36,
+        "ta": "m"
+      }
+    },
+    {
+      "id": "RWdmPBIK-3OHe0HCKaE9O",
+      "type": "sticker",
+      "schema": 2,
+      "position": {
+        "x": 1176.8930084634833,
+        "y": -205.22511867643948
+      },
+      "size": {
+        "width": 341.0533035260227,
+        "height": 341.0533035260227
+      },
+      "version": 322,
+      "versionNonce": 555401636,
+      "createdAt": 1796485509027,
+      "updatedAt": 1796486913086,
+      "createdBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "updatedBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "alpha": 100,
+      "zIndex": 59,
+      "rotation": 0,
+      "groupIds": [],
+      "isLocked": false,
+      "isDeleted": false,
+      "isDTO": true,
+      "text": "<p>Моргают 2sec.</p><p>Забывают про охоту. Двигаются вперед.</p><p>Если натыкаются на препятствия, то проверяют стены в следующием порядке: вверх, влево, вниз и вправо</p>",
+      "style": {
+        "tc": "#3A3A3A",
+        "tff": "EB Garamond, Segoe UI Emoji",
+        "tfs": 31,
+        "tfsa": true,
+        "ta": "m",
+        "tva": "m",
+        "fc": "#e3c2b7",
+        "fs": "s"
+      },
+      "isAuthorVisible": false
+    },
+    {
+      "id": "8ZoMJ30ERH7Q7--uoSt8Y",
+      "type": "sticker",
+      "schema": 2,
+      "position": {
+        "x": -578.6312583417654,
+        "y": 255.02609927282052
+      },
+      "size": {
+        "width": 140.1998694233162,
+        "height": 140.1998694233162
+      },
+      "version": 439,
+      "versionNonce": 1746414492,
+      "createdAt": 1796486257164,
+      "updatedAt": 1796487701498,
+      "createdBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "updatedBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "alpha": 100,
+      "zIndex": 60,
+      "rotation": 0,
+      "groupIds": [],
+      "isLocked": false,
+      "isDeleted": false,
+      "isDTO": true,
+      "text": "<p>Пакман может съесть призрака в режиме испуга</p>",
+      "style": {
+        "tc": "#3A3A3A",
+        "tff": "EB Garamond, Segoe UI Emoji",
+        "tfs": 22,
+        "tfsa": true,
+        "ta": "m",
+        "tva": "m",
+        "fc": "#F5F5F5",
+        "fs": "s"
+      },
+      "isAuthorVisible": false
+    },
+    {
+      "id": "kJYtjPgL6-xCoNrwAkQnK",
+      "type": "sticker",
+      "schema": 2,
+      "position": {
+        "x": 296.4378199736989,
+        "y": -337.6811104183105
+      },
+      "size": {
+        "width": 43.437200861226366,
+        "height": 43.437200861226366
+      },
+      "version": 153,
+      "versionNonce": 355195044,
+      "createdAt": 1796487369868,
+      "updatedAt": 1796487384718,
+      "createdBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "updatedBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "alpha": 100,
+      "zIndex": 61,
+      "rotation": 0,
+      "groupIds": [],
+      "isLocked": false,
+      "isDeleted": false,
+      "isDTO": true,
+      "text": "<p>Сразу на поле</p>",
+      "style": {
+        "tc": "#3A3A3A",
+        "tff": "EB Garamond, Segoe UI Emoji",
+        "tfs": 13,
+        "tfsa": true,
+        "ta": "m",
+        "tva": "m",
+        "fc": "#F5F5F5",
+        "fs": "s"
+      },
+      "isAuthorVisible": false
+    },
+    {
+      "id": "ri6eZtHSr6nZrbhOOfzTC",
+      "type": "sticker",
+      "schema": 2,
+      "position": {
+        "x": 366.7026000723831,
+        "y": -250.1125407742253
+      },
+      "size": {
+        "width": 43.437200861226366,
+        "height": 43.437200861226366
+      },
+      "version": 110,
+      "versionNonce": 1344472732,
+      "createdAt": 1796487389255,
+      "updatedAt": 1796487599806,
+      "createdBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "updatedBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "alpha": 100,
+      "zIndex": 62,
+      "rotation": 0,
+      "groupIds": [],
+      "isLocked": false,
+      "isDeleted": false,
+      "isDTO": true,
+      "text": "<p>0dt</p>",
+      "style": {
+        "tc": "#3A3A3A",
+        "tff": "EB Garamond, Segoe UI Emoji",
+        "tfs": 30,
+        "tfsa": true,
+        "ta": "m",
+        "tva": "m",
+        "fc": "#F5F5F5",
+        "fs": "s"
+      },
+      "isAuthorVisible": false
+    },
+    {
+      "id": "X_aLVIXdbV4-Ew2sUVg68",
+      "type": "sticker",
+      "schema": 2,
+      "position": {
+        "x": 366.62325654155757,
+        "y": -70.23768639682861
+      },
+      "size": {
+        "width": 43.437200861226366,
+        "height": 43.437200861226366
+      },
+      "version": 69,
+      "versionNonce": 2079899036,
+      "createdAt": 1796487422449,
+      "updatedAt": 1796487593223,
+      "createdBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "updatedBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "alpha": 100,
+      "zIndex": 63,
+      "rotation": 0,
+      "groupIds": [],
+      "isLocked": false,
+      "isDeleted": false,
+      "isDTO": true,
+      "text": "<p>30dt</p>",
+      "style": {
+        "tc": "#3A3A3A",
+        "tff": "EB Garamond, Segoe UI Emoji",
+        "tfs": 21,
+        "tfsa": true,
+        "ta": "m",
+        "tva": "m",
+        "fc": "#F5F5F5",
+        "fs": "s"
+      },
+      "isAuthorVisible": false
+    },
+    {
+      "id": "FfNi3bpLbgWnve2GxmSgj",
+      "type": "sticker",
+      "schema": 2,
+      "position": {
+        "x": -344.39591769581546,
+        "y": 254.73637296169855
+      },
+      "size": {
+        "width": 140,
+        "height": 140
+      },
+      "version": 180,
+      "versionNonce": 1705698596,
+      "createdAt": 1796487657890,
+      "updatedAt": 1796487890334,
+      "createdBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "updatedBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "alpha": 100,
+      "zIndex": 64,
+      "rotation": 0,
+      "groupIds": [],
+      "isLocked": false,
+      "isDeleted": false,
+      "isDTO": true,
+      "text": "<p>Если пакман умер до выхода какого-то призрака, счётчик удаляется и заменяется на глобальный</p>",
+      "style": {
+        "tc": "#3A3A3A",
+        "tff": "EB Garamond, Segoe UI Emoji",
+        "tfs": 17,
+        "tfsa": true,
+        "ta": "m",
+        "tva": "m",
+        "fc": "#F5F5F5",
+        "fs": "s"
+      },
+      "isAuthorVisible": false
+    },
+    {
+      "id": "zzscGOoZJuPOghbNO3D3t",
+      "type": "sticker",
+      "schema": 2,
+      "position": {
+        "x": -246.20716974032837,
+        "y": 414.24694330583316
+      },
+      "size": {
+        "width": 104.99822576979807,
+        "height": 104.99822576979807
+      },
+      "version": 155,
+      "versionNonce": 1253863196,
+      "createdAt": 1796487904448,
+      "updatedAt": 1796488011928,
+      "createdBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "updatedBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "alpha": 100,
+      "zIndex": 65,
+      "rotation": 0,
+      "groupIds": [],
+      "isLocked": false,
+      "isDeleted": false,
+      "isDTO": true,
+      "text": "<p>Pinky - 7dt</p><p>Inky - 17dt</p><p>Clyde - 32dt</p>",
+      "style": {
+        "tc": "#3A3A3A",
+        "tff": "EB Garamond, Segoe UI Emoji",
+        "tfs": 21,
+        "tfsa": true,
+        "ta": "m",
+        "tva": "m",
+        "fc": "#F5F5F5",
+        "fs": "s"
+      },
+      "isAuthorVisible": false
+    },
+    {
+      "id": "o3bjqvJAIB71n-ryn6lvD",
+      "type": "sticker",
+      "schema": 2,
+      "position": {
+        "x": -202.022546497356,
+        "y": 255.27685965584678
+      },
+      "size": {
+        "width": 140,
+        "height": 140
+      },
+      "version": 105,
+      "versionNonce": 551198884,
+      "createdAt": 1796488061949,
+      "updatedAt": 1796488106745,
+      "createdBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "updatedBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "alpha": 100,
+      "zIndex": 66,
+      "rotation": 0,
+      "groupIds": [],
+      "isLocked": false,
+      "isDeleted": false,
+      "isDTO": true,
+      "text": "<p>Также отсчёт после обычной смерти</p>",
+      "style": {
+        "tc": "#3A3A3A",
+        "tff": "EB Garamond, Segoe UI Emoji",
+        "tfs": 25,
+        "tfsa": true,
+        "ta": "m",
+        "tva": "m",
+        "fc": "#F5F5F5",
+        "fs": "s"
+      },
+      "isAuthorVisible": false
+    },
+    {
+      "id": "TEZlTXj73V3FtBuSydgCY",
+      "type": "sticker",
+      "schema": 2,
+      "position": {
+        "x": 39.7828919973517,
+        "y": 254.69835178844295
+      },
+      "size": {
+        "width": 140,
+        "height": 140
+      },
+      "version": 192,
+      "versionNonce": 141787812,
+      "createdAt": 1796488169139,
+      "updatedAt": 1796488238617,
+      "createdBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "updatedBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "alpha": 100,
+      "zIndex": 67,
+      "rotation": 0,
+      "groupIds": [],
+      "isLocked": false,
+      "isDeleted": false,
+      "isDTO": true,
+      "text": "<p>Если пакман не ест точки в течение 30sec, след призрак выходит из дома, сбрасывая счётчик</p>",
+      "style": {
+        "tc": "#3A3A3A",
+        "tff": "EB Garamond, Segoe UI Emoji",
+        "tfs": 17,
+        "tfsa": true,
+        "ta": "m",
+        "tva": "m",
+        "fc": "#F5F5F5",
+        "fs": "s"
+      },
+      "isAuthorVisible": false
+    },
+    {
+      "id": "FTfQ8smfIuw25wjbjUUPi",
+      "type": "sticker",
+      "schema": 2,
+      "position": {
+        "x": 1810.558541231733,
+        "y": -15.83278758956753
+      },
+      "size": {
+        "width": 104.99822576979807,
+        "height": 104.99822576979807
+      },
+      "version": 57,
+      "versionNonce": 51652772,
+      "createdAt": 1796488438050,
+      "updatedAt": 1796488438058,
+      "createdBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "updatedBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "alpha": 100,
+      "zIndex": 70,
+      "rotation": 0,
+      "groupIds": [],
+      "isLocked": false,
+      "isDeleted": false,
+      "isDTO": true,
+      "text": "<p>Pinky - 7dt</p><p>Inky - 17dt</p><p>Clyde - 32dt</p>",
+      "style": {
+        "tc": "#3A3A3A",
+        "tff": "EB Garamond, Segoe UI Emoji",
+        "tfs": 21,
+        "tfsa": true,
+        "ta": "m",
+        "tva": "m",
+        "fc": "#F5F5F5",
+        "fs": "s"
+      },
+      "isAuthorVisible": false
+    },
+    {
+      "id": "CwwI-e_FGC_tOPD9AwuQb",
+      "type": "image",
+      "schema": 2,
+      "position": {
+        "x": -1119.1798312388096,
+        "y": -332.0650164434319
+      },
+      "size": {
+        "width": 391.1664697002743,
+        "height": 433.0771628824466
+      },
+      "version": 312,
+      "versionNonce": 1139764772,
+      "createdAt": 1796488504473,
+      "updatedAt": 1796488533004,
+      "createdBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "updatedBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "alpha": 100,
+      "zIndex": 74,
+      "rotation": 0,
+      "groupIds": [],
+      "isLocked": false,
+      "isDeleted": false,
+      "isDTO": true,
+      "fileId": "Ez_m69aEUf8zBuiYVstcmvMqo1lDarKqyRYA-lJs",
+      "src": "https://unidraw-prod-public.t-static.ru/images/Ez_m69aEUf8zBuiYVstcmvMqo1lDarKqyRYA-lJs.png",
+      "scale": [
+        1,
+        1
+      ],
+      "style": {
+        "tc": "#3A3A3A",
+        "tff": "Neue Haas Unica, Segoe UI Emoji",
+        "tfs": 20,
+        "ta": "m",
+        "tva": "m",
+        "sc": "transparent",
+        "sw": 2,
+        "ss": "s"
+      },
+      "text": "<p></p>",
+      "status": "saved",
+      "crop": {
+        "rotation": 0,
+        "x": 0,
+        "y": 0,
+        "height": 1,
+        "width": 1,
+        "shape": "custom"
+      }
+    },
+    {
+      "id": "7_h_hKZmTGyjMhYKLslJp",
+      "type": "sticker",
+      "schema": 2,
+      "position": {
+        "x": -689.0951125226572,
+        "y": -296.1523592336358
+      },
+      "size": {
+        "width": 140,
+        "height": 140
+      },
+      "version": 251,
+      "versionNonce": 926473884,
+      "createdAt": 1796488546823,
+      "updatedAt": 1796488620488,
+      "createdBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "updatedBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "alpha": 100,
+      "zIndex": 75,
+      "rotation": 0,
+      "groupIds": [],
+      "isLocked": false,
+      "isDeleted": false,
+      "isDTO": true,
+      "text": "<p>Красная зона - призраки не могут идти вверх</p>",
+      "style": {
+        "tc": "#3A3A3A",
+        "tff": "EB Garamond, Segoe UI Emoji",
+        "tfs": 23,
+        "tfsa": true,
+        "ta": "m",
+        "tva": "m",
+        "fc": "#F5F5F5",
+        "fs": "s"
+      },
+      "isAuthorVisible": false
+    },
+    {
+      "id": "kTlB0KfPXNS9IEv8lnAnw",
+      "type": "sticker",
+      "schema": 2,
+      "position": {
+        "x": -549.2331273866765,
+        "y": -282.4329540083767
+      },
+      "size": {
+        "width": 111.13801401789965,
+        "height": 111.13801401789965
+      },
+      "version": 272,
+      "versionNonce": 473884964,
+      "createdAt": 1796488667190,
+      "updatedAt": 1796488682112,
+      "createdBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "updatedBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "alpha": 100,
+      "zIndex": 76,
+      "rotation": 0,
+      "groupIds": [],
+      "isLocked": false,
+      "isDeleted": false,
+      "isDTO": true,
+      "text": "<p>в режиме испуга игнорируют</p>",
+      "style": {
+        "tc": "#3A3A3A",
+        "tff": "EB Garamond, Segoe UI Emoji",
+        "tfs": 20,
+        "tfsa": true,
+        "ta": "m",
+        "tva": "m",
+        "fc": "#F5F5F5",
+        "fs": "s"
+      },
+      "isAuthorVisible": false
+    },
+    {
+      "id": "YYh3ctR84h3XhAiot7TOM",
+      "type": "sticker",
+      "schema": 2,
+      "position": {
+        "x": -676.8181679777509,
+        "y": -91.9999996393552
+      },
+      "size": {
+        "width": 140,
+        "height": 140
+      },
+      "version": 51,
+      "versionNonce": 1295808676,
+      "createdAt": 1796488773340,
+      "updatedAt": 1796488785264,
+      "createdBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "updatedBy": "954089a2-31be-40c1-8c71-6c7e3904f277",
+      "alpha": 100,
+      "zIndex": 77,
+      "rotation": 0,
+      "groupIds": [],
+      "isLocked": false,
+      "isDeleted": false,
+      "isDTO": true,
+      "text": "<p>В розовой зоне призраки получают штраф по скорости</p>",
+      "style": {
+        "tc": "#3A3A3A",
+        "tff": "EB Garamond, Segoe UI Emoji",
+        "tfs": 21,
+        "tfsa": true,
+        "ta": "m",
+        "tva": "m",
+        "fc": "#F5F5F5",
+        "fs": "s"
+      },
+      "isAuthorVisible": false
+    }
+  ],
+  "files": {
+    "Ez_m69aEUf8zBuiYVstcmvMqo1lDarKqyRYA-lJs": {
+      "created": 1796489635339,
+      "dataURL": "data:image/png;base64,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",
+      "id": "Ez_m69aEUf8zBuiYVstcmvMqo1lDarKqyRYA-lJs"
+    }
+  }
+}
