@@ -10,10 +10,7 @@
 //#include "module4.h"
 
 // Константы (если понадобятся пишите их здесь пж)
-#define UP 1
-#define DOWN 2
-#define LEFT 3
-#define RIGHT 4
+
 
 ///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 int main() {    
@@ -46,26 +43,24 @@ int main() {
         if (key == 'q')
             break;
 
-        // Нельзя развернуться прямо в противоположную сторону
         switch (key) {
             case KEY_UP:
-                if (direction != DOWN) direction = UP;
+                direction = UP;
                 break;
             case KEY_DOWN:
-                if (direction != UP) direction = DOWN;
+                direction = DOWN;
                 break;
             case KEY_LEFT:
-                if (direction != RIGHT) direction = LEFT;
+                direction = LEFT;
                 break;
             case KEY_RIGHT:
-                if (direction != LEFT) direction = RIGHT;
+                direction = RIGHT;
                 break;
         }
-        //int kakTam = movingPacman(pacmanCoor, setka);
+        movingPacman(pacmanCoor, setka, direction);
 
         clear();
         updateDisplay(setka);
-        printw("\nScore: %d\n", score);
         refresh();
 
         napms(speed);

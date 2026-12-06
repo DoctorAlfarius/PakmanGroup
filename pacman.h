@@ -1,9 +1,13 @@
 #ifndef PACMAN_H
-#define LEVEL_LOADER_H
+#define PACMAN_H
 
-#define FIELD_MAX_H   31
-#define FIELD_MAX_W   28
+#include "types.h"
 
-int findPacman(int *setka){};
+#define UP 1
+#define DOWN 2
+#define LEFT 3
+#define RIGHT 4
+
+int movingPacman(Coords pacman, int *setka, int direction);
 
 #endif
