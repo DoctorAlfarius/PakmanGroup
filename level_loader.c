@@ -2,7 +2,6 @@
 #include <ncurses.h>
 #include <stddef.h>
 
-// Матрица поля 28x36 из символов ('-', '|' - стены, '*' - еда, ' ' - пусто)
 static const char matrixStart[FIELD_MAX_H][FIELD_MAX_W + 1] = {
     "------------------------------------",
     "|****************||****************|",
@@ -34,12 +33,10 @@ static const char matrixStart[FIELD_MAX_H][FIELD_MAX_W + 1] = {
     "------------------------------------"
 };
 
-// Возвращает символ (оставлена с твоим именем и параметром)
 char whatIsThis(int value) {
     return (char)value;
 }
 
-// Вставляем матрицу, и он преобразует ее в исходную
 void makeMatrix(int *setka) {
     for (int y = 0; y < FIELD_MAX_H; y++) {
         for (int x = 0; x < FIELD_MAX_W; x++) {
@@ -48,7 +45,6 @@ void makeMatrix(int *setka) {
     }
 }
 
-// Для вывода матрицы на экран
 void updateDisplay(int *setka) {
     for (int y = 0; y < FIELD_MAX_H; y++) {
         for (int x = 0; x < FIELD_MAX_W; x++) {
