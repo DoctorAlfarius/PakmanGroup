@@ -16,7 +16,11 @@
 int main() {    
     
     //bool running = true;
-    initscr();
+    initscr(); 
+    cbreak();
+    noecho();
+    keypad(stdscr, TRUE);
+    nodelay(stdscr, TRUE);
 
     // Создание матрицы поля (если вам нужно обратится к конкретной клетке, используйте setka[y * FIELD_MAX_W + x], где y выбирает ряд, а x столбец)
     int *setka = malloc(FIELD_MAX_H * FIELD_MAX_W * sizeof(*setka));
@@ -40,6 +44,7 @@ int main() {
     while (1) {
         int key = getch();
 
+        // !!!!!!!!!!!!!!!!!!!!!!!!!!!! ИСПОЛЬЗУЙТЕ АНГЛИСКУЮ РАСКЛАДКУ ИНАЧЕ НЕ ВЫЙДЕТ
         if (key == 'q')
             break;
 
@@ -57,7 +62,7 @@ int main() {
                 direction = RIGHT;
                 break;
         }
-        movingPacman(pacmanCoor, setka, direction);
+        movingPacman(&pacmanCoor, setka, direction);
 
         clear();
         updateDisplay(setka);

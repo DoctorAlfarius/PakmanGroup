@@ -8,6 +8,6 @@
 #define LEFT 3
 #define RIGHT 4
 
-int movingPacman(Coords pacman, int *setka, int direction);
+int movingPacman(Coords *pacman, int *setka, int direction);
 
 #endif

@@ -2,8 +2,8 @@
 #define TYPES_H
 
 typedef struct {
-    int col;
     int row;
+    int col;
 } Coords;
 
 #define FIELD_MAX_H   31
