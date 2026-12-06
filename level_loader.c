@@ -53,8 +53,6 @@ void updateDisplay(int *setka) {
         printw("\n");
     }
 }
-
-// Заполнение структуры LevelData из твоей матрицы
 int parse_level_file(const char *filepath, LevelData *level) {
     (void)filepath;
     if (level == NULL) {
