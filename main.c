@@ -5,7 +5,7 @@
 
 // Заголовки модулей (можете выбирать любые названия) 
 #include "level_loader.h"
-//#include "module2.h"
+#include "pacman.h"
 #include "mode_ghost.h"
 //#include "module4.h"
 
@@ -30,19 +30,48 @@ int main() {
     }
 
     makeMatrix(setka);
-    updateDisplay(setka);
-    refresh();
-    getch();
-    endwin();
+    
+    int direction = RIGHT;
+    int speed = 200;
+    int score = 0;
+    int indx = 655;
+    int row = indx / FIELD_MAX_W;
+    int col = indx % FIELD_MAX_W;
+    Coords pacmanCoor = {row, col};
+    
 
-    /* Основной цикл (пока тут проверка нажатия клавиш - на будущее)
-    while (running) {
-        InputKey key = render_get_input();
-        if (key == KEY_QUIT) {
-            running = false;
+    while (1) {
+        int key = getch();
+
+        if (key == 'q')
             break;
+
+        // Нельзя развернуться прямо в противоположную сторону
+        switch (key) {
+            case KEY_UP:
+                if (direction != DOWN) direction = UP;
+                break;
+            case KEY_DOWN:
+                if (direction != UP) direction = DOWN;
+                break;
+            case KEY_LEFT:
+                if (direction != RIGHT) direction = LEFT;
+                break;
+            case KEY_RIGHT:
+                if (direction != LEFT) direction = RIGHT;
+                break;
         }
-    }*/
+        //int kakTam = movingPacman(pacmanCoor, setka);
+
+        clear();
+        updateDisplay(setka);
+        printw("\nScore: %d\n", score);
+        refresh();
+
+        napms(speed);
+    }
+
+    endwin();
 
     free(setka);
 
