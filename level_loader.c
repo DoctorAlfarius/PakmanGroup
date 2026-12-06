@@ -36,6 +36,8 @@ static const int matrixStart[FIELD_MAX_H][FIELD_MAX_W] = {
     {2,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2},
     {2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2},
 };
+
+// заменяет цифры в матрице на значки (для вывода)
 char whatIsThis(int value) {
     switch (value) {
         case 0: return ' ';
@@ -46,6 +48,8 @@ char whatIsThis(int value) {
     }
     return '?';
 }
+
+// Вставляете матрицу и он её превращает в начальную 
 void makeMatrix(int *setka) {
     for (int y = 0; y < FIELD_MAX_H; y++) {
         for (int x = 0; x < FIELD_MAX_W; x++) {
@@ -54,6 +58,8 @@ void makeMatrix(int *setka) {
     }
 }
 
+
+// Для вывода матрицы на экран
 void updateDisplay(int *setka) {
     for (int y = 0; y < FIELD_MAX_H; y++) {
         for (int x = 0; x < FIELD_MAX_W; x++) {
