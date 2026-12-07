@@ -68,7 +68,16 @@ int move_base(char **setka, int x, int y, Ghost *ghost) {
         }
     }
 
-    
-
     return 0;
+}
+
+// режим преследования
+int move_hunt(char **setka, int x, int y, Ghost *ghost) {
+
+    
+}
+
+// режим испуга
+int move_scary(char **setka, int x, int y, Ghost *ghost) {
+
 }
