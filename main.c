@@ -41,6 +41,7 @@ int main() {
     int rage = 0;
     Coords pacmanCoor = {row, col};
     
+    
 
     while (1) {
         int key = getch();

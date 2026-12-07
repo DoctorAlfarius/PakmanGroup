@@ -8,6 +8,8 @@
 #define LEFT 3
 #define RIGHT 4
 
+int findNumber(int *setka, int target);
+
 int movingPacman(Coords *pacman, int *setka, int direction, int score, int *rage);
 
 #endif
