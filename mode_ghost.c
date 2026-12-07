@@ -1,5 +1,6 @@
 #include <stdio.h>
 #include <stdlib.h>
+
 #include "mode_ghost.h"
 
 // Призраки
@@ -27,7 +28,7 @@ Ghost clyde = {
     .dir = 2,
     .mode = GHOST_BASE};
 
-    // Проверка, можно ли двигаться
+// Проверка, можно ли двигаться
 int can_move(char **setka, int x, int y) {
     if (setka[x][y] == '-') //позже также написать символы призраков и пакмана
         return 0;
@@ -71,13 +72,111 @@ int move_base(char **setka, int x, int y, Ghost *ghost) {
     return 0;
 }
 
-// режим преследования
-int move_hunt(char **setka, int x, int y, Ghost *ghost) {
+// режим преследования(алгоритм BFS - краткий путь до цели)
+int move_hunt(char **setka, Coords *pacman, Ghost *ghost) {
 
+    // посетили ли уже клетку 0 - нет, 1 - да
+    int visited[FIELD_MAX_H][FIELD_MAX_W] = {0};
+
+    // откуда пришли в каждую клетку
+    int parent_x[FIELD_MAX_H][FIELD_MAX_W];
+    int parent_y[FIELD_MAX_H][FIELD_MAX_W];
+
+    // очередь
+    int queue_x[FIELD_MAX_H * FIELD_MAX_W];
+    int queue_y[FIELD_MAX_H * FIELD_MAX_W];
+
+    int head = 0; //откуда забрали элемент
+    int tail = 0; //куда добавили элемент
     
+    // позиции, когда начали поиск пути
+    int st_g_x = ghost->x;
+    int st_g_y = ghost->y;
+
+    int st_p_x = pacman->row;
+    int st_p_y = pacman->col;
+
+    // добавляем в очередь и отмечаем, что уже посетили эту клетку
+    queue_x[tail] = st_g_x;
+    queue_y[tail] = st_g_y;
+    tail++;
+
+    visited[st_g_x][st_g_y] = 1;
+
+    int found = 0;
+
+    // обход путя
+    while (head < tail) {
+        int x = queue_x[head];
+        int y = queue_y[head];
+        head++;
+
+        // проверка направлений
+        for (int d = 0; d < 4; d++) {
+            int nx = x + dx[d];
+            int ny = y + dy[d];
+
+            // Проверка стен
+            if (setka[nx * FIELD_MAX_W + ny] == '-') //дописать символы потом
+                continue;
+
+            // Проверка посещённых клеток
+            if (visited[nx][ny])
+                continue;
+
+            // отметить клетку, запомнить в какой были до этого 
+            visited[nx][ny] = 1;
+
+            parent_x[nx][ny] = x;
+            parent_y[nx][ny] = y;
+
+            // проверка, является ли клетка - клеткой пакмана
+            if (nx == st_p_x && ny == st_p_y) {
+                found = 1;
+                break;
+            }
+
+            // добавление в очередь
+            queue_x[tail] = nx;
+            queue_y[tail] = ny;
+            tail++;
+        }
+
+        // путь найден
+        if (found) {
+            break;
+        }
+    }
+
+    // если путя нет
+    if (!found) {
+        return 0;
+    }
+
+    // Восстанавливаем путь от Пакмана назад
+    int path_x = st_p_x;
+    int path_y = st_p_y;
+
+    // Идём назад, пока не найдём первую клетку после призрака
+    while (parent_x[path_x][path_y] != st_g_x ||
+           parent_y[path_x][path_y] != st_g_y) {
+
+        int prev_x = parent_x[path_x][path_y];
+        int prev_y = parent_y[path_x][path_y];
+
+        path_x = prev_x;
+        path_y = prev_y;
+    }
+
+    // Перемещаем призрака на один шаг
+    ghost->x = path_x;
+    ghost->y = path_y;
+
+    return 1;
 }
 
 // режим испуга
 int move_scary(char **setka, int x, int y, Ghost *ghost) {
+    
 
 }
