@@ -1,14 +1,9 @@
 #ifndef LEVEL_LOADER_H
 #define LEVEL_LOADER_H
 
-#define FIELD_MAX_H   28
-#define FIELD_MAX_W   36
 #define GHOSTS_LIMIT  4
 
-typedef struct {
-    int col;
-    int row;
-} Coords;
+#include "types.h"
 
 typedef struct {
     char cells[FIELD_MAX_H][FIELD_MAX_W];
