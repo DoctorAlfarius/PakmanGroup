@@ -33,12 +33,15 @@ int main() {
     makeMatrix(setka);
     
     int direction = RIGHT;
-    int speed = 200;
-    int score = 0;
-    int indx = 655;
+    int speed = 200; // Для усокрения игры уменьшайте
+    int score = 0; // Счёт игры
+    int lifes = 3;
+
+    // Вычисление начального расположения пакмана и создание pacmanCoor с кго нынешними координатами
+    int indx = 655; // Пока временное расположение пакмана, потом можно его расположить правильно
     int row = indx / FIELD_MAX_W;
     int col = indx % FIELD_MAX_W;
-    int rage = 0;
+    int rage = 0; // сколько шагов пакмана ещё будет длиться ярость (при съедании энерджайзера становится 50)
     Coords pacmanCoor = {row, col};
     
     
@@ -50,7 +53,7 @@ int main() {
         if (key == 'q')
             break;
 
-        switch (key) {
+        switch (key) { // проверка нажатия клавиш
             case KEY_UP:
                 direction = UP;
                 break;
@@ -64,12 +67,13 @@ int main() {
                 direction = RIGHT;
                 break;
         }
-        score = movingPacman(&pacmanCoor, setka, direction, score, &rage);
+        score = movingPacman(&pacmanCoor, setka, direction, score, &rage); // Основная функция для перемещения пакмана и столкновения с обьектами
 
         clear();
-        updateDisplay(setka);
+        updateDisplay(setka); // Отрисовка матрицы и передлка цифр в символы
+
         printw("CHET: %d\n", score);
-        if (rage > 0) {
+        if (rage > 0) { // акативируется после поедания энерджайзера
             printw("RAGE!!!\n");
             rage -= 1;
         }
