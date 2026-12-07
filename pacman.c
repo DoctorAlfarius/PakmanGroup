@@ -1,6 +1,6 @@
 #include "pacman.h" 
 
-int movingPacman(Coords *pacman, int *setka, int direction, int score) {
+int movingPacman(Coords *pacman, int *setka, int direction, int score, int *rage) {
 
     // Передвижение по нажатию клавиши
     Coords oldPos = *pacman;
@@ -15,7 +15,11 @@ int movingPacman(Coords *pacman, int *setka, int direction, int score) {
         pacman->col = oldPos.col;
     }
     else if (setka[pacman->row * FIELD_MAX_W + pacman->col] == 1) {
-        score++;
+        score += 10;
+    }
+    else if (setka[pacman->row * FIELD_MAX_W + pacman->col] == 3) {
+        score += 50;
+        *rage = 50;
     }
 
     setka[oldPos.row * FIELD_MAX_W + oldPos.col] = 0;

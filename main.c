@@ -38,6 +38,7 @@ int main() {
     int indx = 655;
     int row = indx / FIELD_MAX_W;
     int col = indx % FIELD_MAX_W;
+    int rage = 0;
     Coords pacmanCoor = {row, col};
     
 
@@ -62,10 +63,15 @@ int main() {
                 direction = RIGHT;
                 break;
         }
-        score = movingPacman(&pacmanCoor, setka, direction, score);
+        score = movingPacman(&pacmanCoor, setka, direction, score, &rage);
 
         clear();
         updateDisplay(setka);
+        printw("CHET: %d\n", score);
+        if (rage > 0) {
+            printw("RAGE!!!\n");
+            rage -= 1;
+        }
         refresh();
 
         napms(speed);
