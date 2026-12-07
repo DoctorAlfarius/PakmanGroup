@@ -62,7 +62,7 @@ int main() {
                 direction = RIGHT;
                 break;
         }
-        movingPacman(&pacmanCoor, setka, direction);
+        score = movingPacman(&pacmanCoor, setka, direction, score);
 
         clear();
         updateDisplay(setka);
