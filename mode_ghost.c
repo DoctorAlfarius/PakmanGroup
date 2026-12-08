@@ -29,8 +29,8 @@ Ghost clyde = {
     .mode = GHOST_BASE};
 
 // Проверка, можно ли двигаться
-int can_move(char **setka, int x, int y) {
-    if (setka[x][y] == '-') //позже также написать символы призраков и пакмана
+int can_move(int *setka, int x, int y) {
+    if (setka[y * FIELD_MAX_W + x] == 2) //позже также написать символы призраков и пакмана
         return 0;
     return 1;
 }
@@ -41,7 +41,7 @@ int dx[4] = {-1, 1, 0, 0};
 int dy[4] = {0, 0, -1, 1};
 
 // режим хаотичного движения/движения на рандом, кроме стены
-int move_base(char **setka, int x, int y, Ghost *ghost) {
+int move_base(int *setka, int x, int y, Ghost *ghost) {
     
     for (int g = 0; g < 4; g++) {
         int count = 0;
@@ -73,7 +73,7 @@ int move_base(char **setka, int x, int y, Ghost *ghost) {
 }
 
 // режим преследования(алгоритм BFS - краткий путь до цели)
-int move_hunt(char **setka, Coords *pacman, Ghost *ghost) {
+int move_hunt(int *setka, Coords *pacman, Ghost *ghost) {
 
     // посетили ли уже клетку 0 - нет, 1 - да
     int visited[FIELD_MAX_H][FIELD_MAX_W] = {0};
@@ -176,7 +176,7 @@ int move_hunt(char **setka, Coords *pacman, Ghost *ghost) {
 }
 
 // режим испуга
-int move_scary(char **setka, int x, int y, Ghost *ghost) {
+int move_scary(int *setka, int x, int y, Ghost *ghost) {
     
 
 }
