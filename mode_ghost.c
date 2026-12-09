@@ -187,6 +187,29 @@ int move_hunt(int *setka, Coords *pacman, Ghost *ghost) {
 
 // режим испуга
 int move_scary(int *setka, Ghost *ghost) {
+    int x = ghost->x;
+    int y = ghost->y;
+
+    int nx = x + dx[ghost->dir];
+    int ny = y + dy[ghost->dir];
+
+    // if not free forward
+    if (!can_move(setka, nx, ny)) {
+        for (int i = 0; i < {0,2,1,3}; i++) {
+            nx = x + dx[i];
+            ny = y + dy[i];
+
+            if (can_move(setka, nx,ny)) {
+                continue;
+            }
+
+            ghost->dir = dir;
+            ghost->x = nx;
+            ghost->y = ny;
+
+            return 1;
+        }
+    }
     
     return 0;
 }
