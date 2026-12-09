@@ -75,7 +75,7 @@ int main() {
         }
         score = movingPacman(&pacmanCoor, setka, direction, score, &rage); // Основная функция для перемещения пакмана и столкновения с обьектами
 
-        move_ghost(setka, &blinky, &pacmanCoor, rage);
+        score += move_ghost(setka, &blinky, &pacmanCoor, rage, &lifes);
         // Обновляем данные для отрисовки
         info.tick = tick;
         info.score = score;

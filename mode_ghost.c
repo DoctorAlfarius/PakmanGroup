@@ -234,7 +234,7 @@ int move_scary(int *setka, Ghost *ghost) {
 }
 
 // Итоговая функция обьединяющая весь файл для использования в main
-void move_ghost(int *setka, Ghost *ghost, Coords *pacman, int rage) {
+int move_ghost(int *setka, Ghost *ghost, Coords *pacman, int rage, int *life) {
 
     int old_ghost_x = ghost->x;
     int old_ghost_y = ghost->y;
@@ -255,5 +255,20 @@ void move_ghost(int *setka, Ghost *ghost, Coords *pacman, int rage) {
         ghost->nastupil = setka[ghost->x * FIELD_MAX_W + ghost->y];
         setka[ghost->x * FIELD_MAX_W + ghost->y] = 6; 
     }
+
+    // Контакт с пакманом
+    if (pacman->row == ghost->x && pacman->col == ghost->y) {
+        ghost->x = ghost->start_x;
+        ghost->y = ghost->start_y;
+        ghost->nastupil = 0;
+        if (rage <= 0) {
+            *life -= 1;
+        }
+        else {
+            return 200;
+        }
+    }
+
     ghost->mode_timer--;
+    return 0;
 }
