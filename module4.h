@@ -2,7 +2,6 @@
 #define MODULE4_H
 
 #include "types.h"
-#include "mode_ghost.h"
 
 // Структура с информацией о текущем кадре (для красивого интерфейса и реплея)
 typedef struct {
