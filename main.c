@@ -7,7 +7,7 @@
 #include "level_loader.h"
 #include "pacman.h"
 #include "mode_ghost.h"
-//#include "module4.h"
+#include "module4.h"
 
 // Константы (если понадобятся пишите их здесь пж)
 
@@ -36,6 +36,12 @@ int main() {
     int speed = 200; // Для усокрения игры уменьшайте
     int score = 0; // Счёт игры
     int lifes = 3;
+    int tick = 0;
+
+    FrameInfo info = { .tick = 0, .score = 0, .lives = 3, .rage = 0 };
+
+    // Очищаем файл реплея перед началом игры (создастся replay.txt)
+    replay_init("replay.txt");
 
     // Вычисление начального расположения пакмана и создание pacmanCoor с кго нынешними координатами
     int indx = 655; // Пока временное расположение пакмана, потом можно его расположить правильно
@@ -69,15 +75,22 @@ int main() {
         }
         score = movingPacman(&pacmanCoor, setka, direction, score, &rage); // Основная функция для перемещения пакмана и столкновения с обьектами
 
-        clear();
-        updateDisplay(setka); // Отрисовка матрицы и передлка цифр в символы
+        // Обновляем данные для отрисовки
+        info.tick = tick;
+        info.score = score;
+        info.lives = lifes;
+        info.rage = (rage > 0) ? 1 : 0; // Если ярость > 0, передаем 1, иначе 0
 
-        printw("CHET: %d\n", score);
-        if (rage > 0) { // акативируется после поедания энерджайзера
-            printw("RAGE!!!\n");
-            rage -= 1;
+        render_game_screen(setka, &info);
+
+        if (tick % 10 == 0) {
+            replay_write_frame("replay.txt", setka, &info);
         }
-        refresh();
+
+        if (rage > 0) { // акативируется после поедания энерджайзера
+            rage--;
+        }
+        tick++;
 
         napms(speed);
     }

@@ -1,5 +1,12 @@
 #include "pacman.h" 
-
+int findNumber(int *setka, int target) {
+    for (int i = 0; i < FIELD_MAX_H * FIELD_MAX_W; i++) {
+        if (setka[i] == target) {
+            return i;
+        }
+    }
+    return -1;
+}
 int movingPacman(Coords *pacman, int *setka, int direction, int score, int *rage) {
 
     // Передвижение по нажатию клавиши
