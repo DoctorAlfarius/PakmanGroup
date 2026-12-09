@@ -193,16 +193,34 @@ int move_scary(int *setka, Ghost *ghost) {
     int nx = x + dx[ghost->dir];
     int ny = y + dy[ghost->dir];
 
+    // Если можно двигаться
+    if (can_move(setka, nx, ny)) {
+        ghost->x = nx;
+        ghost->y = ny;
+        return 1;
+    }
+
     // if not free forward
-    if (!can_move(setka, nx, ny)) {
-        for (int i = 0; i < {0,2,1,3}; i++) {
-            nx = x + dx[i];
-            ny = y + dy[i];
+    int dirs[4] = {0, 1, 2, 3};
 
-            if (can_move(setka, nx,ny)) {
-                continue;
-            }
+    // Случайное направление
+    for (int i = 0; i < 4; i++) {
+        int r = rand() % 4;
+        int temp = dirs[i];
+        dirs[i] = dirs[r];
+        dirs[r] = temp;
+    }
+    
+    for (int i = 0; i < 4; i++) {
+        int dir = dirs[i];
 
+        // Чтобы назад не повернул
+        if (dir == (ghost->dir + 2) % 4) continue;
+
+        nx = x + dx[i];
+        ny = y + dy[i];
+
+        if (can_move(setka, nx,ny)) {
             ghost->dir = dir;
             ghost->x = nx;
             ghost->y = ny;
@@ -210,6 +228,7 @@ int move_scary(int *setka, Ghost *ghost) {
             return 1;
         }
     }
+
     
     return 0;
 }
