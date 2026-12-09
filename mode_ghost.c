@@ -9,29 +9,37 @@ Ghost blinky = {
     .x = 13, .y = 12,
     .start_x = 13, .start_y = 12, 
     .dir = 2,
-    .mode = GHOST_HUNT};
+    .mode = GHOST_HUNT,
+    .mode_timer = 20,
+    .mode_timer_max = 20};
 
 Ghost pinky = {
     .x = 14, .y = 14,
     .start_x = 14, .start_y = 14,
     .dir = 0 ,
-    .mode = GHOST_BASE};
+    .mode = GHOST_BASE,
+    .mode_timer = 10,
+    .mode_timer_max = 10};
 
 Ghost inky = {
     .x = 12, .y = 15,
     .start_x = 12, .start_y = 15, 
     .dir = 3,
-    .mode = GHOST_BASE};
+    .mode = GHOST_BASE,
+    .mode_timer = 10,
+    .mode_timer_max = 10};
 
 Ghost clyde = {
     .x = 15, .y = 15,
     .start_x = 15, .start_y = 15, 
     .dir = 2,
-    .mode = GHOST_BASE};
+    .mode = GHOST_BASE,
+    .mode_timer = 10,
+    .mode_timer_max = 10};
 
 // Проверка, можно ли двигаться
 int can_move(int *setka, int x, int y) {
-    if (setka[y * FIELD_MAX_W + x] == 2) //позже также написать символы призраков и пакмана
+    if (setka[x * FIELD_MAX_W + y] == 2) //позже также написать символы призраков и пакмана
         return 0;
     return 1;
 }
@@ -42,7 +50,7 @@ int dx[4] = {-1, 1, 0, 0};
 int dy[4] = {0, 0, -1, 1};
 
 // режим хаотичного движения/движения на рандом, кроме стены
-int move_base(int *setka, int x, int y, Ghost *ghost) {
+int move_base(int *setka, Ghost *ghost) {
     
     for (int g = 0; g < 4; g++) {
         int count = 0;
@@ -57,6 +65,7 @@ int move_base(int *setka, int x, int y, Ghost *ghost) {
             // новые координаты
             int nx = ghost->x + dx[count];
             int ny = ghost->y + dy[count];
+            
 
             // запись новых координат
             if (can_move(setka, nx, ny)) {
@@ -118,7 +127,7 @@ int move_hunt(int *setka, Coords *pacman, Ghost *ghost) {
             int ny = y + dy[d];
 
             // Проверка стен
-            if (setka[nx * FIELD_MAX_W + ny] == '-') //дописать символы потом
+            if (setka[nx * FIELD_MAX_W + ny] == 2) //дописать символы потом
                 continue;
 
             // Проверка посещённых клеток
@@ -177,7 +186,32 @@ int move_hunt(int *setka, Coords *pacman, Ghost *ghost) {
 }
 
 // режим испуга
-int move_scary(int *setka, int x, int y, Ghost *ghost) {
+int move_scary(int *setka, Ghost *ghost) {
     
+    return 0;
+}
 
+// Итоговая функция обьединяющая весь файл для использования в main
+void move_ghost(int *setka, Ghost *ghost, Coords *pacman, int rage) {
+
+    int old_ghost_x = ghost->x;
+    int old_ghost_y = ghost->y;
+
+    // Переключение режима с безделья на охоту
+    if (ghost->mode_timer < ghost->mode_timer_max*(-1)) ghost->mode_timer = ghost->mode_timer_max;
+
+    // Проверка режима
+    if (rage <= 0) {
+        if (ghost->mode_timer >= ghost->mode_timer_max/(-3)) move_hunt(setka, pacman, ghost);
+        else move_base(setka, ghost);
+    }
+    else move_scary(setka, ghost);
+
+    // Ставим призрака на новую клетку
+    if (old_ghost_x != ghost->x || old_ghost_y != ghost->y) {
+        setka[old_ghost_x * FIELD_MAX_W + old_ghost_y] = ghost->nastupil;
+        ghost->nastupil = setka[ghost->x * FIELD_MAX_W + ghost->y];
+        setka[ghost->x * FIELD_MAX_W + ghost->y] = 6; 
+    }
+    ghost->mode_timer--;
 }

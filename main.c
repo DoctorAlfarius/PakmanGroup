@@ -50,7 +50,7 @@ int main() {
     int rage = 0; // сколько шагов пакмана ещё будет длиться ярость (при съедании энерджайзера становится 50)
     Coords pacmanCoor = {row, col};
     
-    
+    setka[blinky.x * FIELD_MAX_W + blinky.y] = 6;
 
     while (1) {
         int key = getch();
@@ -75,6 +75,7 @@ int main() {
         }
         score = movingPacman(&pacmanCoor, setka, direction, score, &rage); // Основная функция для перемещения пакмана и столкновения с обьектами
 
+        move_ghost(setka, &blinky, &pacmanCoor, rage);
         // Обновляем данные для отрисовки
         info.tick = tick;
         info.score = score;

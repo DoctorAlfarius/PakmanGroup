@@ -17,12 +17,22 @@ typedef struct { //запись всех параметров призрака
     int start_y;
     int dir; //с какой стороны пришёл 
     GhostMode mode;
+    int mode_timer;
+    int mode_timer_max;
+    int nastupil;
 } Ghost;
+
+extern Ghost blinky;
+extern Ghost pinky;
+extern Ghost inky;
+extern Ghost clyde;
+
 
 int can_move(int *setka, int x, int y);
 
-int move_base(int *setka, int x, int y, Ghost *ghost);
+int move_base(int *setka, Ghost *ghost);
 int move_hunt(int *setka, Coords *pacman, Ghost *ghost);
-int move_scary(int *setka, int x, int y, Ghost *ghost);
+int move_scary(int *setka, Ghost *ghost);
+void move_ghost(int *setka, Ghost *ghost, Coords *pacman, int rage);
 
 #endif
