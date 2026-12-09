@@ -37,33 +37,10 @@ static const int matrixStart[FIELD_MAX_H][FIELD_MAX_W] = {
     {2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2},
 };
 
-char whatIsThis(int value) {
-    switch (value) {
-        case 0: return ' ';
-        case 1: return 'o';
-        case 2: return '~';
-        case 3: return 'O';
-        case 4: return 'D';
-        case 5: return 'G';
-        case 7: return '!';
-        case 8: return '!';
-    }
-    return '?';
-}
-
 void makeMatrix(int *setka) {
     for (int y = 0; y < FIELD_MAX_H; y++) {
         for (int x = 0; x < FIELD_MAX_W; x++) {
             setka[y * FIELD_MAX_W + x] = (int)matrixStart[y][x];
         }
-    }
-}
-
-void updateDisplay(int *setka) {
-    for (int y = 0; y < FIELD_MAX_H; y++) {
-        for (int x = 0; x < FIELD_MAX_W; x++) {
-            printw("%c", whatIsThis(setka[y * FIELD_MAX_W + x]));
-        }
-        printw("\n");
     }
 }

@@ -12,11 +12,7 @@ typedef struct {
     int food_total;
 } LevelData;
 
-char whatIsThis(int value);
-
 void makeMatrix(int *setka);
-
-void updateDisplay(int *setka);
 
 int parse_level_file(const char *filepath, LevelData *level);
 

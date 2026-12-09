@@ -1,3 +1,4 @@
+#include "mode_ghost.h"
 #include <stdio.h>
 #include <stdlib.h>
 
