@@ -64,7 +64,9 @@ int is_red_zone(int x, int y) {
 
 // Проверка, можно ли двигаться
 int can_move(int *setka, int x, int y, int dir) {
-    if (setka[x * FIELD_MAX_W + y] == 2) //позже также написать символы призраков и пакмана
+    if (setka[x * FIELD_MAX_W + y] == 2 || 
+        setka[x * FIELD_MAX_W + y] == 7 || setka[x * FIELD_MAX_W + y] == 8 ||
+    setka[x * FIELD_MAX_W + y] == 6) 
         return 0;
 
     // Откуда шагаем
