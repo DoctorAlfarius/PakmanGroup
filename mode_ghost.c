@@ -43,19 +43,41 @@ Ghost clyde = {
     .mode_timer = 10,
     .mode_timer_max = 10};
 
-// Проверка, можно ли двигаться
-int can_move(int *setka, int x, int y) {
-    if (setka[x * FIELD_MAX_W + y] == 2 ||
-    setka[x * FIELD_MAX_W + y] == 5 || setka[x * FIELD_MAX_W + y] == 6) {
-        return 0;
-    }
-    return 1;
-}
 
 // направления движения
 // 0 - вверх, 1 - вниз, 2 - влево, 3 - вправо
 int dx[4] = {-1, 1, 0, 0};
 int dy[4] = {0, 0, -1, 1};
+
+
+
+int is_red_zone(int x, int y) {
+    // Верхние красные зоны
+    if (x == 11 && (y == 12 || y == 15)) return 1;
+    
+    // Нижние красные зоны
+    if (x == 19 && (y == 9 || y == 18)) return 1;
+    
+    return 0;
+}
+
+
+// Проверка, можно ли двигаться
+int can_move(int *setka, int x, int y, int dir) {
+    if (setka[x * FIELD_MAX_W + y] == 2) //позже также написать символы призраков и пакмана
+        return 0;
+
+    // Откуда шагаем
+    int cx = x - dx[dir]; 
+    int cy = y - dy[dir];
+
+    // Проверка красных зон
+    if (dir == 0 && is_red_zone(cx, cy)) 
+        return 0;
+
+    return 1;
+}
+
 
 // Выход призраков из стартовой зоны
 int move_spawn(int *setka, Ghost *ghost) {
@@ -80,7 +102,7 @@ int move_spawn(int *setka, Ghost *ghost) {
     int ny = ghost->y + dy[direction];
 
     // Проверяем препятствие
-    if (!can_move(setka, nx, ny)) {
+    if (!can_move(setka, nx, ny, direction)) {
 
         // Если шли вверх и встретили стену
         if (ghost->spawn_stage == 1 ||
@@ -109,8 +131,6 @@ int move_spawn(int *setka, Ghost *ghost) {
             ghost->spawn_stage = 1;
         }
     }
-
-    return 1;
 }
 
 // режим хаотичного движения/движения на рандом, кроме стены
@@ -132,7 +152,7 @@ int move_base(int *setka, Ghost *ghost) {
             
 
             // запись новых координат
-            if (can_move(setka, nx, ny)) {
+            if (can_move(setka, nx, ny, count)) {
                 ghost->x = nx;
                 ghost->y = ny;
                 ghost->dir = count;
@@ -191,7 +211,7 @@ int move_hunt(int *setka, Coords *pacman, Ghost *ghost) {
             int ny = y + dy[d];
 
             // Проверка стен
-            if (setka[nx * FIELD_MAX_W + ny] == 2) //дописать символы потом
+            if (!can_move(setka, nx, ny, d))
                 continue;
 
             // Проверка посещённых клеток
@@ -250,50 +270,51 @@ int move_hunt(int *setka, Coords *pacman, Ghost *ghost) {
 }
 
 // режим испуга
-int move_scary(int *setka, Ghost *ghost) {
-    int x = ghost->x;
-    int y = ghost->y;
+int move_scary(int *setka, Ghost *ghost, int rage) {
+    if (rage % 2 == 0) {
+        int x = ghost->x;
+        int y = ghost->y;
 
-    int nx = x + dx[ghost->dir];
-    int ny = y + dy[ghost->dir];
+        int nx = x + dx[ghost->dir];
+        int ny = y + dy[ghost->dir];
 
-    // Если можно двигаться
-    if (can_move(setka, nx, ny)) {
-        ghost->x = nx;
-        ghost->y = ny;
-        return 1;
-    }
-
-    // if not free forward
-    int dirs[4] = {0, 1, 2, 3};
-
-    // Случайное направление
-    for (int i = 0; i < 4; i++) {
-        int r = rand() % 4;
-        int temp = dirs[i];
-        dirs[i] = dirs[r];
-        dirs[r] = temp;
-    }
-    
-    for (int i = 0; i < 4; i++) {
-        int dir = dirs[i];
-
-        // Чтобы назад не повернул
-        if (dir == (ghost->dir + 2) % 4) continue;
-
-        nx = x + dx[i];
-        ny = y + dy[i];
-
-        if (can_move(setka, nx,ny)) {
-            ghost->dir = dir;
+        // Если можно двигаться
+        if (can_move(setka, nx, ny, ghost->dir)) {
             ghost->x = nx;
             ghost->y = ny;
-
             return 1;
         }
-    }
 
-    
+        // if not free forward
+        int dirs[4] = {0, 1, 2, 3};
+
+        // Случайное направление
+        for (int i = 0; i < 4; i++) {
+            int r = rand() % 4;
+            int temp = dirs[i];
+            dirs[i] = dirs[r];
+            dirs[r] = temp;
+        }
+        
+        for (int i = 0; i < 4; i++) {
+            int dir = dirs[i];
+
+            // Чтобы назад не повернул
+            if (dir == (ghost->dir + 2) % 4) continue;
+
+            nx = x + dx[i];
+            ny = y + dy[i];
+
+            if (can_move(setka, nx,ny, ghost->dir)) {
+                ghost->dir = dir;
+                ghost->x = nx;
+                ghost->y = ny;
+
+                return 1;
+            }
+        }
+
+    }
     return 0;
 }
 
@@ -319,10 +340,9 @@ int move_ghost(int *setka, Ghost *ghost, Coords *pacman, int rage, int *life, in
                 move_base(setka, ghost);
         }
         else {
-            move_scary(setka, ghost);
+            move_scary(setka, ghost, rage);
         }
     }
-
     // Ставим призрака на новую клетку
     if (old_ghost_x != ghost->x || old_ghost_y != ghost->y) {
         setka[old_ghost_x * FIELD_MAX_W + old_ghost_y] = ghost->nastupil;
@@ -330,19 +350,7 @@ int move_ghost(int *setka, Ghost *ghost, Coords *pacman, int rage, int *life, in
         setka[ghost->x * FIELD_MAX_W + ghost->y] = 6; 
     }
 
-    // Контакт с пакманом
-    if (pacman->row == ghost->x && pacman->col == ghost->y) {
-        ghost->x = ghost->start_x;
-        ghost->y = ghost->start_y;
-        ghost->nastupil = 0;
-        if (rage <= 0) {
-            *life -= 1;
-        }
-        else {
-            return (2**(ragePower++) * 100);
-
-        }
-    }
+    
 
     ghost->mode_timer--;
     return 0;
