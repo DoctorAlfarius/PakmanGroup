@@ -186,50 +186,51 @@ int move_hunt(int *setka, Coords *pacman, Ghost *ghost) {
 }
 
 // режим испуга
-int move_scary(int *setka, Ghost *ghost) {
-    int x = ghost->x;
-    int y = ghost->y;
+int move_scary(int *setka, Ghost *ghost, int rage) {
+    if (rage % 2 == 0) {
+        int x = ghost->x;
+        int y = ghost->y;
 
-    int nx = x + dx[ghost->dir];
-    int ny = y + dy[ghost->dir];
+        int nx = x + dx[ghost->dir];
+        int ny = y + dy[ghost->dir];
 
-    // Если можно двигаться
-    if (can_move(setka, nx, ny)) {
-        ghost->x = nx;
-        ghost->y = ny;
-        return 1;
-    }
-
-    // if not free forward
-    int dirs[4] = {0, 1, 2, 3};
-
-    // Случайное направление
-    for (int i = 0; i < 4; i++) {
-        int r = rand() % 4;
-        int temp = dirs[i];
-        dirs[i] = dirs[r];
-        dirs[r] = temp;
-    }
-    
-    for (int i = 0; i < 4; i++) {
-        int dir = dirs[i];
-
-        // Чтобы назад не повернул
-        if (dir == (ghost->dir + 2) % 4) continue;
-
-        nx = x + dx[i];
-        ny = y + dy[i];
-
-        if (can_move(setka, nx,ny)) {
-            ghost->dir = dir;
+        // Если можно двигаться
+        if (can_move(setka, nx, ny)) {
             ghost->x = nx;
             ghost->y = ny;
-
             return 1;
         }
-    }
 
-    
+        // if not free forward
+        int dirs[4] = {0, 1, 2, 3};
+
+        // Случайное направление
+        for (int i = 0; i < 4; i++) {
+            int r = rand() % 4;
+            int temp = dirs[i];
+            dirs[i] = dirs[r];
+            dirs[r] = temp;
+        }
+        
+        for (int i = 0; i < 4; i++) {
+            int dir = dirs[i];
+
+            // Чтобы назад не повернул
+            if (dir == (ghost->dir + 2) % 4) continue;
+
+            nx = x + dx[i];
+            ny = y + dy[i];
+
+            if (can_move(setka, nx,ny)) {
+                ghost->dir = dir;
+                ghost->x = nx;
+                ghost->y = ny;
+
+                return 1;
+            }
+        }
+
+    }
     return 0;
 }
 
@@ -247,7 +248,7 @@ int move_ghost(int *setka, Ghost *ghost, Coords *pacman, int rage, int *life, in
         if (ghost->mode_timer >= ghost->mode_timer_max/(-3)) move_hunt(setka, pacman, ghost);
         else move_base(setka, ghost);
     }
-    else move_scary(setka, ghost);
+    else move_scary(setka, ghost, rage);
 
     // Ставим призрака на новую клетку
     if (old_ghost_x != ghost->x || old_ghost_y != ghost->y) {
