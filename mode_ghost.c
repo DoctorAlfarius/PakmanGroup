@@ -11,7 +11,8 @@ Ghost blinky = {
     .dir = 2,
     .mode = GHOST_HUNT,
     .mode_timer = 20,
-    .mode_timer_max = 20};
+    .mode_timer_max = 20,
+    .spawn_score = 0};
 
 Ghost pinky = {
     .x = 14, .y = 14,
@@ -20,28 +21,31 @@ Ghost pinky = {
     .spawn_stage = 0,
     .spawn_steps = 0,
     .mode = GHOST_BASE,
-    .mode_timer = 10,
-    .mode_timer_max = 10};
+    .mode_timer = 20,
+    .mode_timer_max = 20,
+    .spawn_score = 0};
 
 Ghost inky = {
-    .x = 12, .y = 15,
-    .start_x = 12, .start_y = 15, 
+    .x = 13, .y = 15,
+    .start_x = 13, .start_y = 15, 
     .dir = 3,
     .spawn_stage = 0,
     .spawn_steps = 0,
     .mode = GHOST_BASE,
-    .mode_timer = 10,
-    .mode_timer_max = 10};
+    .mode_timer = 20,
+    .mode_timer_max = 20,
+    .spawn_score = 300};
 
 Ghost clyde = {
-    .x = 15, .y = 15,
-    .start_x = 15, .start_y = 15, 
+    .x = 14, .y = 15,
+    .start_x = 14, .start_y = 15, 
     .dir = 2,
     .spawn_stage = 0,
     .spawn_steps = 0,
     .mode = GHOST_BASE,
-    .mode_timer = 10,
-    .mode_timer_max = 10};
+    .mode_timer = 20,
+    .mode_timer_max = 20,
+    .spawn_score = 600};
 
 
 // направления движения
@@ -91,7 +95,7 @@ int move_spawn(int *setka, Ghost *ghost) {
         direction = 0; // вверх
     }
     else if (ghost == &inky) {
-        direction = (ghost->spawn_stage == 0) ? 3 : 0;
+        direction = (ghost->spawn_stage == 0) ? 2 : 0;
     }
     else if (ghost == &clyde) {
         direction = (ghost->spawn_stage == 0) ? 2 : 0;
@@ -323,7 +327,7 @@ int move_scary(int *setka, Ghost *ghost, int rage) {
 }
 
 // Итоговая функция обьединяющая весь файл для использования в main
-int move_ghost(int *setka, Ghost *ghost, Coords *pacman, int rage, int *life, int *ragePower) {
+int move_ghost(int *setka, Ghost *ghost, Coords *pacman, int rage, int score) {
 
     int old_ghost_x = ghost->x;
     int old_ghost_y = ghost->y;
@@ -333,12 +337,14 @@ int move_ghost(int *setka, Ghost *ghost, Coords *pacman, int rage, int *life, in
 
     // Проверка выхода из стартовой зоны
     if (ghost->spawn_stage < 2 && ghost != &blinky) {
-        move_spawn(setka, ghost);
+        if (score >= ghost->spawn_score) {
+            move_spawn(setka, ghost);
+        }
     }
     else {
         // Проверка режима
         if (rage <= 0) {
-            if (ghost->mode_timer >= ghost->mode_timer_max / (-3))
+            if (ghost->mode_timer >= ghost->mode_timer_max / (-2))
                 move_hunt(setka, pacman, ghost);
             else
                 move_base(setka, ghost);

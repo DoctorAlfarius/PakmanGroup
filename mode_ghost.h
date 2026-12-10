@@ -22,6 +22,7 @@ typedef struct { //запись всех параметров призрака
     int mode_timer;
     int mode_timer_max;
     int nastupil;
+    int spawn_score;
 } Ghost;
 
 extern Ghost blinky;
@@ -36,6 +37,6 @@ int move_spawn(int *setka, Ghost *ghost);
 int move_base(int *setka, Ghost *ghost);
 int move_hunt(int *setka, Coords *pacman, Ghost *ghost);
 int move_scary(int *setka, Ghost *ghost, int rage);
-int move_ghost(int *setka, Ghost *ghost, Coords *pacman, int rage, int *life, int *ragePower);
+int move_ghost(int *setka, Ghost *ghost, Coords *pacman, int rage, int score);
 
 #endif

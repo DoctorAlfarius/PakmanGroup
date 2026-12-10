@@ -37,6 +37,7 @@ int checkCollision(int *setka, Coords *pacman, int rage, int *life, int *ragePow
                     ghosts[j]->nastupil = setka[new_pos];
                     setka[new_pos] = 6;
                 }
+                setka[pacman->row * FIELD_MAX_W + pacman->col] = 0;
                 pacman->col = 655 % FIELD_MAX_W;
                 pacman->row = 655 / FIELD_MAX_W;
             }
@@ -132,10 +133,10 @@ int main() {
         }
         score = movingPacman(&pacmanCoor, setka, direction, score, &rage); // Основная функция для перемещения пакмана и столкновения с обьектами
         score += checkCollision(setka, &pacmanCoor, rage, &lifes, &ragePower);
-        score += move_ghost(setka, &blinky, &pacmanCoor, rage, &lifes, &ragePower);
-        score += move_ghost(setka, &pinky, &pacmanCoor, rage, &lifes, &ragePower);
-        score += move_ghost(setka, &inky, &pacmanCoor, rage, &lifes, &ragePower);
-        score += move_ghost(setka, &clyde, &pacmanCoor, rage, &lifes, &ragePower);
+        score += move_ghost(setka, &blinky, &pacmanCoor, rage, score);
+        score += move_ghost(setka, &pinky, &pacmanCoor, rage, score);
+        score += move_ghost(setka, &inky, &pacmanCoor, rage, score);
+        score += move_ghost(setka, &clyde, &pacmanCoor, rage, score);
         
 
         score += checkCollision(setka, &pacmanCoor, rage, &lifes, &ragePower);
