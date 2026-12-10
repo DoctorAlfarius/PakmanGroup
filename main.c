@@ -9,8 +9,35 @@
 #include "mode_ghost.h"
 #include "module4.h"
 
-// Константы (если понадобятся пишите их здесь пж)
-
+// Функции main
+int checkCollision(int *setka, Coords *pacman, int rage, int *life, int *ragePower) {
+    
+    Ghost *ghosts[4] = {&blinky, &pinky, &inky, &clyde};
+    for (int i = 0; i < 4; i++) {
+        if (pacman->row == ghosts[i]->x && pacman->col == ghosts[i]->y) {
+            
+            
+            if (rage <= 0) {
+                *life -= 1;
+                setka[ghosts[i]->x * FIELD_MAX_W + ghosts[i]->y] = 0;
+                for (int j = 0; j < 4; j++) {
+                    ghosts[j]->x = ghosts[j]->start_x;
+                    ghosts[j]->y = ghosts[j]->start_y;
+                    ghosts[j]->nastupil = 0;
+                }
+                pacman->col = 655 % FIELD_MAX_W;
+                pacman->row = 655 / FIELD_MAX_W;
+            }
+            else {
+                ghosts[i]->x = ghosts[i]->start_x;
+                ghosts[i]->y = ghosts[i]->start_y;
+                ghosts[i]->nastupil = 0;
+                return (2**(ragePower++) * 100);
+            }
+        }
+    }
+    return 0;
+}
 
 ///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 int main() {    
@@ -75,8 +102,9 @@ int main() {
                 break;
         }
         score = movingPacman(&pacmanCoor, setka, direction, score, &rage); // Основная функция для перемещения пакмана и столкновения с обьектами
-
+        score += checkCollision(setka, &pacmanCoor, rage, &lifes, &ragePower);
         score += move_ghost(setka, &blinky, &pacmanCoor, rage, &lifes, &ragePower);
+        score += checkCollision(setka, &pacmanCoor, rage, &lifes, &ragePower);
         // Обновляем данные для отрисовки
         info.tick = tick;
         info.score = score;

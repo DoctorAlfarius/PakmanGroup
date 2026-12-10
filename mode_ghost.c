@@ -256,19 +256,7 @@ int move_ghost(int *setka, Ghost *ghost, Coords *pacman, int rage, int *life, in
         setka[ghost->x * FIELD_MAX_W + ghost->y] = 6; 
     }
 
-    // Контакт с пакманом
-    if (pacman->row == ghost->x && pacman->col == ghost->y) {
-        ghost->x = ghost->start_x;
-        ghost->y = ghost->start_y;
-        ghost->nastupil = 0;
-        if (rage <= 0) {
-            *life -= 1;
-        }
-        else {
-            return (2**(ragePower++) * 100);
-
-        }
-    }
+    
 
     ghost->mode_timer--;
     return 0;
