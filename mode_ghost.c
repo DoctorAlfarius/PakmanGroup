@@ -17,6 +17,8 @@ Ghost pinky = {
     .x = 14, .y = 14,
     .start_x = 14, .start_y = 14,
     .dir = 0 ,
+    .spawn_stage = 0,
+    .spawn_steps = 0,
     .mode = GHOST_BASE,
     .mode_timer = 10,
     .mode_timer_max = 10};
@@ -25,6 +27,8 @@ Ghost inky = {
     .x = 12, .y = 15,
     .start_x = 12, .start_y = 15, 
     .dir = 3,
+    .spawn_stage = 0,
+    .spawn_steps = 0,
     .mode = GHOST_BASE,
     .mode_timer = 10,
     .mode_timer_max = 10};
@@ -33,14 +37,18 @@ Ghost clyde = {
     .x = 15, .y = 15,
     .start_x = 15, .start_y = 15, 
     .dir = 2,
+    .spawn_stage = 0,
+    .spawn_steps = 0,
     .mode = GHOST_BASE,
     .mode_timer = 10,
     .mode_timer_max = 10};
 
 // Проверка, можно ли двигаться
 int can_move(int *setka, int x, int y) {
-    if (setka[x * FIELD_MAX_W + y] == 2) //позже также написать символы призраков и пакмана
+    if (setka[x * FIELD_MAX_W + y] == 2 ||
+    setka[x * FIELD_MAX_W + y] == 5 || setka[x * FIELD_MAX_W + y] == 6) {
         return 0;
+    }
     return 1;
 }
 
@@ -48,6 +56,62 @@ int can_move(int *setka, int x, int y) {
 // 0 - вверх, 1 - вниз, 2 - влево, 3 - вправо
 int dx[4] = {-1, 1, 0, 0};
 int dy[4] = {0, 0, -1, 1};
+
+// Выход призраков из стартовой зоны
+int move_spawn(int *setka, Ghost *ghost) {
+
+    int direction;
+
+    // Определяем направление для каждого призрака
+    if (ghost == &pinky) {
+        direction = 0; // вверх
+    }
+    else if (ghost == &inky) {
+        direction = (ghost->spawn_stage == 0) ? 3 : 0;
+    }
+    else if (ghost == &clyde) {
+        direction = (ghost->spawn_stage == 0) ? 2 : 0;
+    }
+    else {
+        return 0;
+    }
+
+    int nx = ghost->x + dx[direction];
+    int ny = ghost->y + dy[direction];
+
+    // Проверяем препятствие
+    if (!can_move(setka, nx, ny)) {
+
+        // Если шли вверх и встретили стену
+        if (ghost->spawn_stage == 1 ||
+            ghost == &pinky) {
+
+            ghost->spawn_stage = 2;
+            ghost->mode = GHOST_BASE;
+        }
+
+        return 0;
+    }
+
+    // Перемещаем призрака
+    ghost->x = nx;
+    ghost->y = ny;
+    ghost->dir = direction;
+
+    // Считаем горизонтальные шаги Inky и Clyde
+    if (ghost->spawn_stage == 0 &&
+        (ghost == &inky || ghost == &clyde)) {
+
+        ghost->spawn_steps++;
+
+        // После двух клеток начинаем двигаться вверх
+        if (ghost->spawn_steps >= 2) {
+            ghost->spawn_stage = 1;
+        }
+    }
+
+    return 1;
+}
 
 // режим хаотичного движения/движения на рандом, кроме стены
 int move_base(int *setka, Ghost *ghost) {
@@ -242,12 +306,22 @@ int move_ghost(int *setka, Ghost *ghost, Coords *pacman, int rage, int *life, in
     // Переключение режима с безделья на охоту
     if (ghost->mode_timer < ghost->mode_timer_max*(-1)) ghost->mode_timer = ghost->mode_timer_max;
 
-    // Проверка режима
-    if (rage <= 0) {
-        if (ghost->mode_timer >= ghost->mode_timer_max/(-3)) move_hunt(setka, pacman, ghost);
-        else move_base(setka, ghost);
+    // Проверка выхода из стартовой зоны
+    if (ghost->spawn_stage < 2 && ghost != &blinky) {
+        move_spawn(setka, ghost);
     }
-    else move_scary(setka, ghost);
+    else {
+        // Проверка режима
+        if (rage <= 0) {
+            if (ghost->mode_timer >= ghost->mode_timer_max / (-3))
+                move_hunt(setka, pacman, ghost);
+            else
+                move_base(setka, ghost);
+        }
+        else {
+            move_scary(setka, ghost);
+        }
+    }
 
     // Ставим призрака на новую клетку
     if (old_ghost_x != ghost->x || old_ghost_y != ghost->y) {

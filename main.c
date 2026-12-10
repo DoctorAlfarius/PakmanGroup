@@ -52,6 +52,9 @@ int main() {
     Coords pacmanCoor = {row, col};
     
     setka[blinky.x * FIELD_MAX_W + blinky.y] = 6;
+    setka[pinky.x * FIELD_MAX_W + pinky.y] = 6;
+    setka[inky.x * FIELD_MAX_W + inky.y] = 6;
+    setka[clyde.x * FIELD_MAX_W + clyde.y] = 6;
 
     while (1) {
         int key = getch();
@@ -77,6 +80,10 @@ int main() {
         score = movingPacman(&pacmanCoor, setka, direction, score, &rage); // Основная функция для перемещения пакмана и столкновения с обьектами
 
         score += move_ghost(setka, &blinky, &pacmanCoor, rage, &lifes, &ragePower);
+        score += move_ghost(setka, &pinky, &pacmanCoor, rage, &lifes, &ragePower);
+        score += move_ghost(setka, &inky, &pacmanCoor, rage, &lifes, &ragePower);
+        score += move_ghost(setka, &clyde, &pacmanCoor, rage, &lifes, &ragePower);
+        
         // Обновляем данные для отрисовки
         info.tick = tick;
         info.score = score;
