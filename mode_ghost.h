@@ -33,6 +33,6 @@ int can_move(int *setka, int x, int y);
 int move_base(int *setka, Ghost *ghost);
 int move_hunt(int *setka, Coords *pacman, Ghost *ghost);
 int move_scary(int *setka, Ghost *ghost);
-int move_ghost(int *setka, Ghost *ghost, Coords *pacman, int rage, int *life);
+int move_ghost(int *setka, Ghost *ghost, Coords *pacman, int rage, int *life, int *ragePower);
 
 #endif

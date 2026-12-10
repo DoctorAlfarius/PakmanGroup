@@ -234,7 +234,7 @@ int move_scary(int *setka, Ghost *ghost) {
 }
 
 // Итоговая функция обьединяющая весь файл для использования в main
-int move_ghost(int *setka, Ghost *ghost, Coords *pacman, int rage, int *life) {
+int move_ghost(int *setka, Ghost *ghost, Coords *pacman, int rage, int *life, int *ragePower) {
 
     int old_ghost_x = ghost->x;
     int old_ghost_y = ghost->y;
@@ -265,7 +265,8 @@ int move_ghost(int *setka, Ghost *ghost, Coords *pacman, int rage, int *life) {
             *life -= 1;
         }
         else {
-            return 200;
+            return (2**(ragePower++) * 100);
+
         }
     }
 

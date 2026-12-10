@@ -37,6 +37,7 @@ int main() {
     int score = 0; // Счёт игры
     int lifes = 3;
     int tick = 0;
+    int ragePower = 1;
 
     FrameInfo info = { .tick = 0, .score = 0, .lives = 3, .rage = 0 };
 
@@ -75,7 +76,7 @@ int main() {
         }
         score = movingPacman(&pacmanCoor, setka, direction, score, &rage); // Основная функция для перемещения пакмана и столкновения с обьектами
 
-        score += move_ghost(setka, &blinky, &pacmanCoor, rage, &lifes);
+        score += move_ghost(setka, &blinky, &pacmanCoor, rage, &lifes, &ragePower);
         // Обновляем данные для отрисовки
         info.tick = tick;
         info.score = score;
@@ -90,6 +91,7 @@ int main() {
 
         if (rage > 0) { // акативируется после поедания энерджайзера
             rage--;
+            if (ragePower <= 0) ragePower = 1;
         }
         tick++;
 
