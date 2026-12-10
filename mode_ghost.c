@@ -133,6 +133,8 @@ int move_spawn(int *setka, Ghost *ghost) {
             ghost->spawn_stage = 1;
         }
     }
+
+    return 1;
 }
 
 // режим хаотичного движения/движения на рандом, кроме стены
@@ -304,8 +306,8 @@ int move_scary(int *setka, Ghost *ghost, int rage) {
             // Чтобы назад не повернул
             if (dir == (ghost->dir + 2) % 4) continue;
 
-            nx = x + dx[i];
-            ny = y + dy[i];
+            nx = x + dx[dir];
+            ny = y + dy[dir];
 
             if (can_move(setka, nx,ny, ghost->dir)) {
                 ghost->dir = dir;

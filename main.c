@@ -20,18 +20,40 @@ int checkCollision(int *setka, Coords *pacman, int rage, int *life, int *ragePow
             if (rage <= 0) {
                 *life -= 1;
                 setka[ghosts[i]->x * FIELD_MAX_W + ghosts[i]->y] = 0;
+                // Сначала очищаем старые позиции
+                for (int j = 0; j < 4; j++) {
+                    int old_pos = ghosts[j]->x * FIELD_MAX_W + ghosts[j]->y;
+
+                    setka[old_pos] = ghosts[j]->nastupil;
+                }
+
+                // Затем возвращаем призраков на стартовые позиции
                 for (int j = 0; j < 4; j++) {
                     ghosts[j]->x = ghosts[j]->start_x;
                     ghosts[j]->y = ghosts[j]->start_y;
-                    ghosts[j]->nastupil = 0;
+
+                    int new_pos = ghosts[j]->x * FIELD_MAX_W + ghosts[j]->y;
+
+                    ghosts[j]->nastupil = setka[new_pos];
+                    setka[new_pos] = 6;
                 }
                 pacman->col = 655 % FIELD_MAX_W;
                 pacman->row = 655 / FIELD_MAX_W;
             }
             else {
+                int old_pos = ghosts[i]->x * FIELD_MAX_W + ghosts[i]->y;
+
+                // Освобождаем старую клетку
+                setka[old_pos] = ghosts[i]->nastupil;
+                
+                // Перемещаем призрака на старт
                 ghosts[i]->x = ghosts[i]->start_x;
                 ghosts[i]->y = ghosts[i]->start_y;
-                ghosts[i]->nastupil = 0;
+
+                int new_pos = ghosts[i]->x * FIELD_MAX_W + ghosts[i]->y;
+                // Запоминаем содержимое новой клетки
+                ghosts[i]->nastupil = setka[new_pos];
+                setka[new_pos] = 6;
                 return (2**(ragePower++) * 100);
             }
         }
@@ -78,10 +100,14 @@ int main() {
     int rage = 0; // сколько шагов пакмана ещё будет длиться ярость (при съедании энерджайзера становится 50)
     Coords pacmanCoor = {row, col};
     
-    setka[blinky.x * FIELD_MAX_W + blinky.y] = 6;
-    setka[pinky.x * FIELD_MAX_W + pinky.y] = 6;
-    setka[inky.x * FIELD_MAX_W + inky.y] = 6;
-    setka[clyde.x * FIELD_MAX_W + clyde.y] = 6;
+    Ghost *ghosts[4] = {&blinky, &pinky, &inky, &clyde};
+
+    for (int i = 0; i < 4; i++) {
+        int pos = ghosts[i]->x * FIELD_MAX_W + ghosts[i]->y;
+
+        ghosts[i]->nastupil = setka[pos];
+        setka[pos] = 6;
+    }
 
     while (1) {
         int key = getch();
