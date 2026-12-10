@@ -123,11 +123,17 @@ int main() {
         }
         tick++;
 
+        if ((findNumber(setka, 1) == -1 && findNumber(setka, 3) == -1) || lifes <= 0) {
+            break;
+        }
+
         napms(speed);
     }
 
     endwin();
 
+    if (findNumber(setka, 1) == -1 && findNumber(setka, 3) == -1) printf("!!!!!YOU WIN!!!!!\n");
+    else printf("!!!!!YOU LOSE!!!!!\n");
     free(setka);
 
     return 0;
