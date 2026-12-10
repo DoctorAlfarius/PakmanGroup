@@ -27,8 +27,8 @@ extern Ghost pinky;
 extern Ghost inky;
 extern Ghost clyde;
 
-
-int can_move(int *setka, int x, int y);
+int is_red_zone(int x, int y);
+int can_move(int *setka, int x, int y, int dir);
 
 int move_base(int *setka, Ghost *ghost);
 int move_hunt(int *setka, Coords *pacman, Ghost *ghost);

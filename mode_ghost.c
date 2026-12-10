@@ -37,17 +37,40 @@ Ghost clyde = {
     .mode_timer = 10,
     .mode_timer_max = 10};
 
-// Проверка, можно ли двигаться
-int can_move(int *setka, int x, int y) {
-    if (setka[x * FIELD_MAX_W + y] == 2) //позже также написать символы призраков и пакмана
-        return 0;
-    return 1;
-}
 
 // направления движения
 // 0 - вверх, 1 - вниз, 2 - влево, 3 - вправо
 int dx[4] = {-1, 1, 0, 0};
 int dy[4] = {0, 0, -1, 1};
+
+
+int is_red_zone(int x, int y) {
+    // Верхние красные зоны
+    if (x == 11 && (y == 12 || y == 15)) return 1;
+    
+    // Нижние красные зоны
+    if (x == 19 && (y == 9 || y == 18)) return 1;
+    
+    return 0;
+}
+
+
+// Проверка, можно ли двигаться
+int can_move(int *setka, int x, int y, int dir) {
+    if (setka[x * FIELD_MAX_W + y] == 2) //позже также написать символы призраков и пакмана
+        return 0;
+
+    // Откуда шагаем
+    int cx = x - dx[dir]; 
+    int cy = y - dy[dir];
+
+    // Проверка красных зон
+    if (dir == 0 && is_red_zone(cx, cy)) 
+        return 0;
+
+    return 1;
+}
+
 
 // режим хаотичного движения/движения на рандом, кроме стены
 int move_base(int *setka, Ghost *ghost) {
@@ -68,7 +91,7 @@ int move_base(int *setka, Ghost *ghost) {
             
 
             // запись новых координат
-            if (can_move(setka, nx, ny)) {
+            if (can_move(setka, nx, ny, count)) {
                 ghost->x = nx;
                 ghost->y = ny;
                 ghost->dir = count;
@@ -127,7 +150,7 @@ int move_hunt(int *setka, Coords *pacman, Ghost *ghost) {
             int ny = y + dy[d];
 
             // Проверка стен
-            if (setka[nx * FIELD_MAX_W + ny] == 2) //дописать символы потом
+            if (!can_move(setka, nx, ny, d))
                 continue;
 
             // Проверка посещённых клеток
@@ -195,7 +218,7 @@ int move_scary(int *setka, Ghost *ghost, int rage) {
         int ny = y + dy[ghost->dir];
 
         // Если можно двигаться
-        if (can_move(setka, nx, ny)) {
+        if (can_move(setka, nx, ny, ghost->dir)) {
             ghost->x = nx;
             ghost->y = ny;
             return 1;
@@ -221,7 +244,7 @@ int move_scary(int *setka, Ghost *ghost, int rage) {
             nx = x + dx[i];
             ny = y + dy[i];
 
-            if (can_move(setka, nx,ny)) {
+            if (can_move(setka, nx,ny, ghost->dir)) {
                 ghost->dir = dir;
                 ghost->x = nx;
                 ghost->y = ny;
