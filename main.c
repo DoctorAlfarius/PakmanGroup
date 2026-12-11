@@ -9,8 +9,58 @@
 #include "mode_ghost.h"
 #include "module4.h"
 
-// Константы (если понадобятся пишите их здесь пж)
+// Функции main
+int checkCollision(int *setka, Coords *pacman, int rage, int *life, int *ragePower) {
+    
+    Ghost *ghosts[4] = {&blinky, &pinky, &inky, &clyde};
+    for (int i = 0; i < 4; i++) {
+        if (pacman->row == ghosts[i]->x && pacman->col == ghosts[i]->y) {
+            
+            
+            if (rage <= 0) {
+                *life -= 1;
+                setka[ghosts[i]->x * FIELD_MAX_W + ghosts[i]->y] = 0;
+                // Сначала очищаем старые позиции
+                for (int j = 0; j < 4; j++) {
+                    int old_pos = ghosts[j]->x * FIELD_MAX_W + ghosts[j]->y;
 
+                    setka[old_pos] = ghosts[j]->nastupil;
+                }
+
+                // Затем возвращаем призраков на стартовые позиции
+                for (int j = 0; j < 4; j++) {
+                    ghosts[j]->x = ghosts[j]->start_x;
+                    ghosts[j]->y = ghosts[j]->start_y;
+
+                    int new_pos = ghosts[j]->x * FIELD_MAX_W + ghosts[j]->y;
+
+                    ghosts[j]->nastupil = setka[new_pos];
+                    setka[new_pos] = 6;
+                }
+                setka[pacman->row * FIELD_MAX_W + pacman->col] = 0;
+                pacman->col = 655 % FIELD_MAX_W;
+                pacman->row = 655 / FIELD_MAX_W;
+            }
+            else {
+                int old_pos = ghosts[i]->x * FIELD_MAX_W + ghosts[i]->y;
+
+                // Освобождаем старую клетку
+                setka[old_pos] = ghosts[i]->nastupil;
+                
+                // Перемещаем призрака на старт
+                ghosts[i]->x = ghosts[i]->start_x;
+                ghosts[i]->y = ghosts[i]->start_y;
+
+                int new_pos = ghosts[i]->x * FIELD_MAX_W + ghosts[i]->y;
+                // Запоминаем содержимое новой клетки
+                ghosts[i]->nastupil = setka[new_pos];
+                setka[new_pos] = 6;
+                return (2**(ragePower++) * 100);
+            }
+        }
+    }
+    return 0;
+}
 
 ///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 int main() {    
@@ -37,6 +87,7 @@ int main() {
     int score = 0; // Счёт игры
     int lifes = 3;
     int tick = 0;
+    int ragePower = 1;
 
     FrameInfo info = { .tick = 0, .score = 0, .lives = 3, .rage = 0 };
 
@@ -50,7 +101,14 @@ int main() {
     int rage = 0; // сколько шагов пакмана ещё будет длиться ярость (при съедании энерджайзера становится 50)
     Coords pacmanCoor = {row, col};
     
-    
+    Ghost *ghosts[4] = {&blinky, &pinky, &inky, &clyde};
+
+    for (int i = 0; i < 4; i++) {
+        int pos = ghosts[i]->x * FIELD_MAX_W + ghosts[i]->y;
+
+        ghosts[i]->nastupil = setka[pos];
+        setka[pos] = 6;
+    }
 
     while (1) {
         int key = getch();
@@ -74,6 +132,14 @@ int main() {
                 break;
         }
         score = movingPacman(&pacmanCoor, setka, direction, score, &rage); // Основная функция для перемещения пакмана и столкновения с обьектами
+        score += checkCollision(setka, &pacmanCoor, rage, &lifes, &ragePower);
+        score += move_ghost(setka, &blinky, &pacmanCoor, rage, score);
+        score += move_ghost(setka, &pinky, &pacmanCoor, rage, score);
+        score += move_ghost(setka, &inky, &pacmanCoor, rage, score);
+        score += move_ghost(setka, &clyde, &pacmanCoor, rage, score);
+        
+
+        score += checkCollision(setka, &pacmanCoor, rage, &lifes, &ragePower);
 
         // Обновляем данные для отрисовки
         info.tick = tick;
@@ -89,14 +155,21 @@ int main() {
 
         if (rage > 0) { // акативируется после поедания энерджайзера
             rage--;
+            if (ragePower <= 0) ragePower = 1;
         }
         tick++;
+
+        if ((findNumber(setka, 1) == -1 && findNumber(setka, 3) == -1) || lifes <= 0) {
+            break;
+        }
 
         napms(speed);
     }
 
     endwin();
 
+    if (findNumber(setka, 1) == -1 && findNumber(setka, 3) == -1) printf("!!!!!YOU WIN!!!!!\n");
+    else printf("!!!!!YOU LOSE!!!!!\n");
     free(setka);
 
     return 0;
